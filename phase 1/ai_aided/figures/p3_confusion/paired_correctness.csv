@@ -1,0 +1,5 @@
+category,count,share_of_samples
+correct_both,561,0.561
+new_error_after_blur,398,0.398
+recovered_after_blur,11,0.011
+wrong_both,30,0.03

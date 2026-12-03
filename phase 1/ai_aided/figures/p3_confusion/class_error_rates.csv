@@ -1,0 +1,44 @@
+class_id,class_name,support,clean_errors,blur_errors,clean_error_rate,blur_error_rate,change_percentage_points
+0,red and white circle 20 kph speed limit,3,0,3,0.0,1.0,100.0
+1,red and white circle 30 kph speed limit,63,1,27,0.015873015873015872,0.42857142857142855,41.269841269841265
+2,red and white circle 50 kph speed limit,59,0,45,0.0,0.7627118644067796,76.27118644067797
+3,red and white circle 60 kph speed limit,36,4,6,0.1111111111111111,0.16666666666666666,5.555555555555555
+4,red and white circle 70 kph speed limit,50,0,32,0.0,0.64,64.0
+5,red and white circle 80 kph speed limit,57,2,25,0.03508771929824561,0.43859649122807015,40.35087719298245
+6,end / de-restriction of 80 kph speed limit,5,0,4,0.0,0.8,80.0
+7,red and white circle 100 kph speed limit,31,0,22,0.0,0.7096774193548387,70.96774193548387
+8,red and white circle 120 kph speed limit,26,2,20,0.07692307692307693,0.7692307692307693,69.23076923076923
+9,red and white circle red car and black car no passing,36,0,4,0.0,0.1111111111111111,11.11111111111111
+10,red and white circle red truck and black car no passing,51,1,25,0.0196078431372549,0.49019607843137253,47.05882352941176
+11,red and white triangle road intersection warning,28,0,4,0.0,0.14285714285714285,14.285714285714285
+12,white and yellow diamond priority road,63,7,38,0.1111111111111111,0.6031746031746031,49.2063492063492
+13,red and white upside down triangle yield right-of-way,56,0,5,0.0,0.08928571428571429,8.928571428571429
+14,stop,28,1,18,0.03571428571428571,0.6428571428571429,60.71428571428572
+15,empty red and white circle,15,1,0,0.06666666666666667,0.0,-6.666666666666667
+16,red and white circle no truck entry,15,0,2,0.0,0.13333333333333333,13.333333333333334
+17,red circle with white horizonal stripe no entry,29,0,2,0.0,0.06896551724137931,6.896551724137931
+18,red and white triangle with exclamation mark warning,24,0,9,0.0,0.375,37.5
+19,red and white triangle with black left curve approaching warning,4,0,3,0.0,0.75,75.0
+20,red and white triangle with black right curve approaching warning,9,0,4,0.0,0.4444444444444444,44.44444444444444
+21,red and white triangle with black double curve approaching warning,8,0,3,0.0,0.375,37.5
+22,red and white triangle rough / bumpy road warning,12,4,7,0.3333333333333333,0.5833333333333334,25.000000000000007
+23,red and white triangle car skidding / slipping warning,17,0,4,0.0,0.23529411764705882,23.52941176470588
+24,red and white triangle with merging / narrow lanes warning,3,0,2,0.0,0.6666666666666666,66.66666666666666
+25,red and white triangle with person digging / construction / road work warning,39,1,7,0.02564102564102564,0.1794871794871795,15.384615384615385
+26,red and white triangle with traffic light approaching warning,17,4,8,0.23529411764705882,0.47058823529411764,23.52941176470588
+27,red and white triangle with person walking warning,4,0,2,0.0,0.5,50.0
+28,red and white triangle with child and person walking warning,8,0,3,0.0,0.375,37.5
+29,red and white triangle with bicyle warning,12,0,4,0.0,0.3333333333333333,33.33333333333333
+30,red and white triangle with snowflake / ice warning,17,1,11,0.058823529411764705,0.6470588235294118,58.82352941176471
+31,red and white triangle with deer warning,20,0,7,0.0,0.35,35.0
+32,white circle with gray strike bar no speed limit,7,0,0,0.0,0.0,0.0
+33,blue circle with white right turn arrow mandatory,18,2,3,0.1111111111111111,0.16666666666666666,5.555555555555555
+34,blue circle with white left turn arrow mandatory,7,1,5,0.14285714285714285,0.7142857142857143,57.14285714285714
+35,blue circle with white forward arrow mandatory,26,4,23,0.15384615384615385,0.8846153846153846,73.07692307692307
+36,blue circle with white forward or right turn arrow mandatory,13,1,2,0.07692307692307693,0.15384615384615385,7.6923076923076925
+37,blue circle with white forward or left turn arrow mandatory,4,0,4,0.0,1.0,100.0
+38,blue circle with white keep right arrow mandatory,58,4,27,0.06896551724137931,0.46551724137931033,39.6551724137931
+39,blue circle with white keep left arrow mandatory,6,0,1,0.0,0.16666666666666666,16.666666666666664
+40,blue circle with white arrows indicating a traffic circle,4,0,3,0.0,0.75,75.0
+41,white circle with gray strike bar indicating no passing for cars has ended,6,0,3,0.0,0.5,50.0
+42,white circle with gray strike bar indicating no passing for trucks has ended,6,0,1,0.0,0.16666666666666666,16.666666666666664

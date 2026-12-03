@@ -1,0 +1,174 @@
+condition,true_id,true_name,predicted_id,predicted_name,count,true_class_support,fraction_of_true_class
+clean,1,red and white circle 30 kph speed limit,4,red and white circle 70 kph speed limit,1,63,0.015873015873015872
+clean,3,red and white circle 60 kph speed limit,5,red and white circle 80 kph speed limit,4,36,0.1111111111111111
+clean,5,red and white circle 80 kph speed limit,2,red and white circle 50 kph speed limit,1,57,0.017543859649122806
+clean,5,red and white circle 80 kph speed limit,6,end / de-restriction of 80 kph speed limit,1,57,0.017543859649122806
+clean,8,red and white circle 120 kph speed limit,40,blue circle with white arrows indicating a traffic circle,2,26,0.07692307692307693
+clean,10,red and white circle red truck and black car no passing,9,red and white circle red car and black car no passing,1,51,0.0196078431372549
+clean,12,white and yellow diamond priority road,3,red and white circle 60 kph speed limit,1,63,0.015873015873015872
+clean,12,white and yellow diamond priority road,37,blue circle with white forward or left turn arrow mandatory,1,63,0.015873015873015872
+clean,12,white and yellow diamond priority road,40,blue circle with white arrows indicating a traffic circle,5,63,0.07936507936507936
+clean,14,stop,34,blue circle with white left turn arrow mandatory,1,28,0.03571428571428571
+clean,15,empty red and white circle,40,blue circle with white arrows indicating a traffic circle,1,15,0.06666666666666667
+clean,22,red and white triangle rough / bumpy road warning,25,red and white triangle with person digging / construction / road work warning,2,12,0.16666666666666666
+clean,22,red and white triangle rough / bumpy road warning,31,red and white triangle with deer warning,1,12,0.08333333333333333
+clean,22,red and white triangle rough / bumpy road warning,38,blue circle with white keep right arrow mandatory,1,12,0.08333333333333333
+clean,25,red and white triangle with person digging / construction / road work warning,11,red and white triangle road intersection warning,1,39,0.02564102564102564
+clean,26,red and white triangle with traffic light approaching warning,18,red and white triangle with exclamation mark warning,4,17,0.23529411764705882
+clean,30,red and white triangle with snowflake / ice warning,31,red and white triangle with deer warning,1,17,0.058823529411764705
+clean,33,blue circle with white right turn arrow mandatory,10,red and white circle red truck and black car no passing,1,18,0.05555555555555555
+clean,33,blue circle with white right turn arrow mandatory,34,blue circle with white left turn arrow mandatory,1,18,0.05555555555555555
+clean,34,blue circle with white left turn arrow mandatory,10,red and white circle red truck and black car no passing,1,7,0.14285714285714285
+clean,35,blue circle with white forward arrow mandatory,3,red and white circle 60 kph speed limit,1,26,0.038461538461538464
+clean,35,blue circle with white forward arrow mandatory,14,stop,1,26,0.038461538461538464
+clean,35,blue circle with white forward arrow mandatory,19,red and white triangle with black left curve approaching warning,1,26,0.038461538461538464
+clean,35,blue circle with white forward arrow mandatory,41,white circle with gray strike bar indicating no passing for cars has ended,1,26,0.038461538461538464
+clean,36,blue circle with white forward or right turn arrow mandatory,1,red and white circle 30 kph speed limit,1,13,0.07692307692307693
+clean,38,blue circle with white keep right arrow mandatory,13,red and white upside down triangle yield right-of-way,1,58,0.017241379310344827
+clean,38,blue circle with white keep right arrow mandatory,17,red circle with white horizonal stripe no entry,2,58,0.034482758620689655
+clean,38,blue circle with white keep right arrow mandatory,31,red and white triangle with deer warning,1,58,0.017241379310344827
+blur,0,red and white circle 20 kph speed limit,12,white and yellow diamond priority road,1,3,0.3333333333333333
+blur,0,red and white circle 20 kph speed limit,38,blue circle with white keep right arrow mandatory,2,3,0.6666666666666666
+blur,1,red and white circle 30 kph speed limit,3,red and white circle 60 kph speed limit,2,63,0.031746031746031744
+blur,1,red and white circle 30 kph speed limit,5,red and white circle 80 kph speed limit,2,63,0.031746031746031744
+blur,1,red and white circle 30 kph speed limit,6,end / de-restriction of 80 kph speed limit,2,63,0.031746031746031744
+blur,1,red and white circle 30 kph speed limit,7,red and white circle 100 kph speed limit,1,63,0.015873015873015872
+blur,1,red and white circle 30 kph speed limit,10,red and white circle red truck and black car no passing,4,63,0.06349206349206349
+blur,1,red and white circle 30 kph speed limit,12,white and yellow diamond priority road,8,63,0.12698412698412698
+blur,1,red and white circle 30 kph speed limit,30,red and white triangle with snowflake / ice warning,1,63,0.015873015873015872
+blur,1,red and white circle 30 kph speed limit,34,blue circle with white left turn arrow mandatory,2,63,0.031746031746031744
+blur,1,red and white circle 30 kph speed limit,40,blue circle with white arrows indicating a traffic circle,1,63,0.015873015873015872
+blur,1,red and white circle 30 kph speed limit,42,white circle with gray strike bar indicating no passing for trucks has ended,4,63,0.06349206349206349
+blur,2,red and white circle 50 kph speed limit,1,red and white circle 30 kph speed limit,2,59,0.03389830508474576
+blur,2,red and white circle 50 kph speed limit,3,red and white circle 60 kph speed limit,12,59,0.2033898305084746
+blur,2,red and white circle 50 kph speed limit,5,red and white circle 80 kph speed limit,12,59,0.2033898305084746
+blur,2,red and white circle 50 kph speed limit,6,end / de-restriction of 80 kph speed limit,2,59,0.03389830508474576
+blur,2,red and white circle 50 kph speed limit,10,red and white circle red truck and black car no passing,5,59,0.0847457627118644
+blur,2,red and white circle 50 kph speed limit,12,white and yellow diamond priority road,4,59,0.06779661016949153
+blur,2,red and white circle 50 kph speed limit,17,red circle with white horizonal stripe no entry,1,59,0.01694915254237288
+blur,2,red and white circle 50 kph speed limit,18,red and white triangle with exclamation mark warning,3,59,0.05084745762711865
+blur,2,red and white circle 50 kph speed limit,32,white circle with gray strike bar no speed limit,1,59,0.01694915254237288
+blur,2,red and white circle 50 kph speed limit,38,blue circle with white keep right arrow mandatory,2,59,0.03389830508474576
+blur,2,red and white circle 50 kph speed limit,42,white circle with gray strike bar indicating no passing for trucks has ended,1,59,0.01694915254237288
+blur,3,red and white circle 60 kph speed limit,5,red and white circle 80 kph speed limit,2,36,0.05555555555555555
+blur,3,red and white circle 60 kph speed limit,9,red and white circle red car and black car no passing,4,36,0.1111111111111111
+blur,4,red and white circle 70 kph speed limit,3,red and white circle 60 kph speed limit,12,50,0.24
+blur,4,red and white circle 70 kph speed limit,5,red and white circle 80 kph speed limit,9,50,0.18
+blur,4,red and white circle 70 kph speed limit,10,red and white circle red truck and black car no passing,1,50,0.02
+blur,4,red and white circle 70 kph speed limit,12,white and yellow diamond priority road,5,50,0.1
+blur,4,red and white circle 70 kph speed limit,15,empty red and white circle,2,50,0.04
+blur,4,red and white circle 70 kph speed limit,17,red circle with white horizonal stripe no entry,2,50,0.04
+blur,4,red and white circle 70 kph speed limit,18,red and white triangle with exclamation mark warning,1,50,0.02
+blur,5,red and white circle 80 kph speed limit,2,red and white circle 50 kph speed limit,1,57,0.017543859649122806
+blur,5,red and white circle 80 kph speed limit,3,red and white circle 60 kph speed limit,14,57,0.24561403508771928
+blur,5,red and white circle 80 kph speed limit,10,red and white circle red truck and black car no passing,4,57,0.07017543859649122
+blur,5,red and white circle 80 kph speed limit,15,empty red and white circle,5,57,0.08771929824561403
+blur,5,red and white circle 80 kph speed limit,32,white circle with gray strike bar no speed limit,1,57,0.017543859649122806
+blur,6,end / de-restriction of 80 kph speed limit,32,white circle with gray strike bar no speed limit,1,5,0.2
+blur,6,end / de-restriction of 80 kph speed limit,42,white circle with gray strike bar indicating no passing for trucks has ended,3,5,0.6
+blur,7,red and white circle 100 kph speed limit,3,red and white circle 60 kph speed limit,9,31,0.2903225806451613
+blur,7,red and white circle 100 kph speed limit,5,red and white circle 80 kph speed limit,9,31,0.2903225806451613
+blur,7,red and white circle 100 kph speed limit,12,white and yellow diamond priority road,1,31,0.03225806451612903
+blur,7,red and white circle 100 kph speed limit,16,red and white circle no truck entry,1,31,0.03225806451612903
+blur,7,red and white circle 100 kph speed limit,30,red and white triangle with snowflake / ice warning,1,31,0.03225806451612903
+blur,7,red and white circle 100 kph speed limit,32,white circle with gray strike bar no speed limit,1,31,0.03225806451612903
+blur,8,red and white circle 120 kph speed limit,3,red and white circle 60 kph speed limit,12,26,0.46153846153846156
+blur,8,red and white circle 120 kph speed limit,5,red and white circle 80 kph speed limit,6,26,0.23076923076923078
+blur,8,red and white circle 120 kph speed limit,9,red and white circle red car and black car no passing,1,26,0.038461538461538464
+blur,8,red and white circle 120 kph speed limit,12,white and yellow diamond priority road,1,26,0.038461538461538464
+blur,9,red and white circle red car and black car no passing,3,red and white circle 60 kph speed limit,4,36,0.1111111111111111
+blur,10,red and white circle red truck and black car no passing,3,red and white circle 60 kph speed limit,18,51,0.35294117647058826
+blur,10,red and white circle red truck and black car no passing,5,red and white circle 80 kph speed limit,6,51,0.11764705882352941
+blur,10,red and white circle red truck and black car no passing,9,red and white circle red car and black car no passing,1,51,0.0196078431372549
+blur,11,red and white triangle road intersection warning,10,red and white circle red truck and black car no passing,2,28,0.07142857142857142
+blur,11,red and white triangle road intersection warning,30,red and white triangle with snowflake / ice warning,1,28,0.03571428571428571
+blur,11,red and white triangle road intersection warning,37,blue circle with white forward or left turn arrow mandatory,1,28,0.03571428571428571
+blur,12,white and yellow diamond priority road,3,red and white circle 60 kph speed limit,11,63,0.1746031746031746
+blur,12,white and yellow diamond priority road,5,red and white circle 80 kph speed limit,3,63,0.047619047619047616
+blur,12,white and yellow diamond priority road,18,red and white triangle with exclamation mark warning,1,63,0.015873015873015872
+blur,12,white and yellow diamond priority road,30,red and white triangle with snowflake / ice warning,1,63,0.015873015873015872
+blur,12,white and yellow diamond priority road,37,blue circle with white forward or left turn arrow mandatory,1,63,0.015873015873015872
+blur,12,white and yellow diamond priority road,38,blue circle with white keep right arrow mandatory,1,63,0.015873015873015872
+blur,12,white and yellow diamond priority road,40,blue circle with white arrows indicating a traffic circle,20,63,0.31746031746031744
+blur,13,red and white upside down triangle yield right-of-way,3,red and white circle 60 kph speed limit,2,56,0.03571428571428571
+blur,13,red and white upside down triangle yield right-of-way,12,white and yellow diamond priority road,1,56,0.017857142857142856
+blur,13,red and white upside down triangle yield right-of-way,15,empty red and white circle,1,56,0.017857142857142856
+blur,13,red and white upside down triangle yield right-of-way,34,blue circle with white left turn arrow mandatory,1,56,0.017857142857142856
+blur,14,stop,3,red and white circle 60 kph speed limit,2,28,0.07142857142857142
+blur,14,stop,8,red and white circle 120 kph speed limit,3,28,0.10714285714285714
+blur,14,stop,17,red circle with white horizonal stripe no entry,1,28,0.03571428571428571
+blur,14,stop,33,blue circle with white right turn arrow mandatory,2,28,0.07142857142857142
+blur,14,stop,34,blue circle with white left turn arrow mandatory,7,28,0.25
+blur,14,stop,39,blue circle with white keep left arrow mandatory,2,28,0.07142857142857142
+blur,14,stop,40,blue circle with white arrows indicating a traffic circle,1,28,0.03571428571428571
+blur,16,red and white circle no truck entry,3,red and white circle 60 kph speed limit,1,15,0.06666666666666667
+blur,16,red and white circle no truck entry,9,red and white circle red car and black car no passing,1,15,0.06666666666666667
+blur,17,red circle with white horizonal stripe no entry,39,blue circle with white keep left arrow mandatory,2,29,0.06896551724137931
+blur,18,red and white triangle with exclamation mark warning,6,end / de-restriction of 80 kph speed limit,1,24,0.041666666666666664
+blur,18,red and white triangle with exclamation mark warning,24,red and white triangle with merging / narrow lanes warning,1,24,0.041666666666666664
+blur,18,red and white triangle with exclamation mark warning,26,red and white triangle with traffic light approaching warning,5,24,0.20833333333333334
+blur,18,red and white triangle with exclamation mark warning,39,blue circle with white keep left arrow mandatory,2,24,0.08333333333333333
+blur,19,red and white triangle with black left curve approaching warning,23,red and white triangle car skidding / slipping warning,1,4,0.25
+blur,19,red and white triangle with black left curve approaching warning,30,red and white triangle with snowflake / ice warning,1,4,0.25
+blur,19,red and white triangle with black left curve approaching warning,31,red and white triangle with deer warning,1,4,0.25
+blur,20,red and white triangle with black right curve approaching warning,18,red and white triangle with exclamation mark warning,2,9,0.2222222222222222
+blur,20,red and white triangle with black right curve approaching warning,29,red and white triangle with bicyle warning,1,9,0.1111111111111111
+blur,20,red and white triangle with black right curve approaching warning,31,red and white triangle with deer warning,1,9,0.1111111111111111
+blur,21,red and white triangle with black double curve approaching warning,30,red and white triangle with snowflake / ice warning,1,8,0.125
+blur,21,red and white triangle with black double curve approaching warning,31,red and white triangle with deer warning,2,8,0.25
+blur,22,red and white triangle rough / bumpy road warning,20,red and white triangle with black right curve approaching warning,2,12,0.16666666666666666
+blur,22,red and white triangle rough / bumpy road warning,34,blue circle with white left turn arrow mandatory,1,12,0.08333333333333333
+blur,22,red and white triangle rough / bumpy road warning,37,blue circle with white forward or left turn arrow mandatory,4,12,0.3333333333333333
+blur,23,red and white triangle car skidding / slipping warning,3,red and white circle 60 kph speed limit,2,17,0.11764705882352941
+blur,23,red and white triangle car skidding / slipping warning,5,red and white circle 80 kph speed limit,2,17,0.11764705882352941
+blur,24,red and white triangle with merging / narrow lanes warning,6,end / de-restriction of 80 kph speed limit,1,3,0.3333333333333333
+blur,24,red and white triangle with merging / narrow lanes warning,30,red and white triangle with snowflake / ice warning,1,3,0.3333333333333333
+blur,25,red and white triangle with person digging / construction / road work warning,10,red and white circle red truck and black car no passing,3,39,0.07692307692307693
+blur,25,red and white triangle with person digging / construction / road work warning,12,white and yellow diamond priority road,1,39,0.02564102564102564
+blur,25,red and white triangle with person digging / construction / road work warning,18,red and white triangle with exclamation mark warning,2,39,0.05128205128205128
+blur,25,red and white triangle with person digging / construction / road work warning,39,blue circle with white keep left arrow mandatory,1,39,0.02564102564102564
+blur,26,red and white triangle with traffic light approaching warning,18,red and white triangle with exclamation mark warning,4,17,0.23529411764705882
+blur,26,red and white triangle with traffic light approaching warning,22,red and white triangle rough / bumpy road warning,1,17,0.058823529411764705
+blur,26,red and white triangle with traffic light approaching warning,34,blue circle with white left turn arrow mandatory,3,17,0.17647058823529413
+blur,27,red and white triangle with person walking warning,18,red and white triangle with exclamation mark warning,1,4,0.25
+blur,27,red and white triangle with person walking warning,28,red and white triangle with child and person walking warning,1,4,0.25
+blur,28,red and white triangle with child and person walking warning,3,red and white circle 60 kph speed limit,1,8,0.125
+blur,28,red and white triangle with child and person walking warning,6,end / de-restriction of 80 kph speed limit,1,8,0.125
+blur,28,red and white triangle with child and person walking warning,39,blue circle with white keep left arrow mandatory,1,8,0.125
+blur,29,red and white triangle with bicyle warning,6,end / de-restriction of 80 kph speed limit,1,12,0.08333333333333333
+blur,29,red and white triangle with bicyle warning,18,red and white triangle with exclamation mark warning,1,12,0.08333333333333333
+blur,29,red and white triangle with bicyle warning,30,red and white triangle with snowflake / ice warning,1,12,0.08333333333333333
+blur,29,red and white triangle with bicyle warning,31,red and white triangle with deer warning,1,12,0.08333333333333333
+blur,30,red and white triangle with snowflake / ice warning,18,red and white triangle with exclamation mark warning,7,17,0.4117647058823529
+blur,30,red and white triangle with snowflake / ice warning,21,red and white triangle with black double curve approaching warning,2,17,0.11764705882352941
+blur,30,red and white triangle with snowflake / ice warning,31,red and white triangle with deer warning,2,17,0.11764705882352941
+blur,31,red and white triangle with deer warning,3,red and white circle 60 kph speed limit,2,20,0.1
+blur,31,red and white triangle with deer warning,5,red and white circle 80 kph speed limit,1,20,0.05
+blur,31,red and white triangle with deer warning,18,red and white triangle with exclamation mark warning,2,20,0.1
+blur,31,red and white triangle with deer warning,29,red and white triangle with bicyle warning,2,20,0.1
+blur,33,blue circle with white right turn arrow mandatory,17,red circle with white horizonal stripe no entry,2,18,0.1111111111111111
+blur,33,blue circle with white right turn arrow mandatory,42,white circle with gray strike bar indicating no passing for trucks has ended,1,18,0.05555555555555555
+blur,34,blue circle with white left turn arrow mandatory,9,red and white circle red car and black car no passing,1,7,0.14285714285714285
+blur,34,blue circle with white left turn arrow mandatory,10,red and white circle red truck and black car no passing,2,7,0.2857142857142857
+blur,34,blue circle with white left turn arrow mandatory,17,red circle with white horizonal stripe no entry,2,7,0.2857142857142857
+blur,35,blue circle with white forward arrow mandatory,3,red and white circle 60 kph speed limit,12,26,0.46153846153846156
+blur,35,blue circle with white forward arrow mandatory,5,red and white circle 80 kph speed limit,1,26,0.038461538461538464
+blur,35,blue circle with white forward arrow mandatory,7,red and white circle 100 kph speed limit,1,26,0.038461538461538464
+blur,35,blue circle with white forward arrow mandatory,9,red and white circle red car and black car no passing,4,26,0.15384615384615385
+blur,35,blue circle with white forward arrow mandatory,14,stop,3,26,0.11538461538461539
+blur,35,blue circle with white forward arrow mandatory,24,red and white triangle with merging / narrow lanes warning,1,26,0.038461538461538464
+blur,35,blue circle with white forward arrow mandatory,41,white circle with gray strike bar indicating no passing for cars has ended,1,26,0.038461538461538464
+blur,36,blue circle with white forward or right turn arrow mandatory,4,red and white circle 70 kph speed limit,1,13,0.07692307692307693
+blur,36,blue circle with white forward or right turn arrow mandatory,34,blue circle with white left turn arrow mandatory,1,13,0.07692307692307693
+blur,37,blue circle with white forward or left turn arrow mandatory,17,red circle with white horizonal stripe no entry,4,4,1.0
+blur,38,blue circle with white keep right arrow mandatory,3,red and white circle 60 kph speed limit,7,58,0.1206896551724138
+blur,38,blue circle with white keep right arrow mandatory,10,red and white circle red truck and black car no passing,1,58,0.017241379310344827
+blur,38,blue circle with white keep right arrow mandatory,12,white and yellow diamond priority road,4,58,0.06896551724137931
+blur,38,blue circle with white keep right arrow mandatory,17,red circle with white horizonal stripe no entry,14,58,0.2413793103448276
+blur,38,blue circle with white keep right arrow mandatory,26,red and white triangle with traffic light approaching warning,1,58,0.017241379310344827
+blur,39,blue circle with white keep left arrow mandatory,3,red and white circle 60 kph speed limit,1,6,0.16666666666666666
+blur,40,blue circle with white arrows indicating a traffic circle,5,red and white circle 80 kph speed limit,1,4,0.25
+blur,40,blue circle with white arrows indicating a traffic circle,17,red circle with white horizonal stripe no entry,2,4,0.5
+blur,41,white circle with gray strike bar indicating no passing for cars has ended,16,red and white circle no truck entry,1,6,0.16666666666666666
+blur,41,white circle with gray strike bar indicating no passing for cars has ended,32,white circle with gray strike bar no speed limit,2,6,0.3333333333333333
+blur,42,white circle with gray strike bar indicating no passing for trucks has ended,3,red and white circle 60 kph speed limit,1,6,0.16666666666666666
