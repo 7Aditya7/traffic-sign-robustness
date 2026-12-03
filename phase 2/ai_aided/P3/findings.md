@@ -1,0 +1,11 @@
+# P3 findings (fill after execution)
+- Research questions: layer-wise attention evolution; semantic region localization; joint faithfulness.
+- Initial expectations: layer and family differences; potentially higher symbol enrichment; attention not necessarily important.
+- Actual sample coverage and exclusions:
+- Main observation and quantitative evidence (figure, counts, effect, uncertainty):
+- Follow-up selected from exploration and confirmation result:
+- Representative and contradictory examples:
+- Joint comparison with P4 (only after IG rankings available):
+- Confirmed / contradicted / unresolved expectations:
+- Failed designs, if actually encountered:
+- Limitations and presentation takeaway:
