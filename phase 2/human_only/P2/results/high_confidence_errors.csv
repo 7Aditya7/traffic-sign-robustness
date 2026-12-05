@@ -1,0 +1,10 @@
+split,image_id,true_label,subset,prediction,confidence,correct,true_name,prediction_name,own_similarity,nearest_class,nearest_correct,predicted_similarity,predicted_minus_true
+test,11966,8,confirm,40,0.97610295,False,Speed limit (120km/h),Roundabout mandatory,0.2877655,40,False,0.8450631,0.5572976
+test,1693,11,confirm,30,0.9418232,False,Right-of-way at intersection,Beware of ice/snow,0.5318799,30,False,0.8743336,0.34245372
+test,5726,22,confirm,25,0.8947855,False,Bumpy road,Road work,0.436743,25,False,0.63478947,0.19804648
+test,6614,26,confirm,18,0.99110126,False,Traffic signals,General caution,0.80677086,18,False,0.8781289,0.071358025
+test,6645,26,confirm,18,0.9963882,False,Traffic signals,General caution,0.71408635,18,False,0.92850333,0.21441698
+test,6525,26,confirm,18,0.9966689,False,Traffic signals,General caution,0.7323563,18,False,0.9241636,0.19180727
+test,6619,26,confirm,18,0.99286616,False,Traffic signals,General caution,0.7900358,18,False,0.89076746,0.10073167
+test,8037,33,confirm,34,0.85076135,False,Turn right ahead,Turn left ahead,0.6547121,34,False,0.7675649,0.11285281
+test,10259,40,confirm,8,0.985246,False,Roundabout mandatory,Speed limit (120km/h),-0.012501183,8,False,0.81322765,0.82572883

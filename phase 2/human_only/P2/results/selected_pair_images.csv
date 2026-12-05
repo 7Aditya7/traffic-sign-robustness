@@ -1,0 +1,21 @@
+split,image_id,true_label,subset,prediction,confidence,correct,true_name,prediction_name,own_similarity,nearest_class,nearest_correct,predicted_similarity,predicted_minus_true,margin,separated
+test,4336,18,confirm,18,0.9990878,True,General caution,General caution,0.98263603,18,True,0.98263603,0.0,0.87218463,True
+test,4540,18,confirm,18,0.99917525,True,General caution,General caution,0.983334,18,True,0.983334,0.0,0.89911515,True
+test,4314,18,confirm,18,0.9987577,True,General caution,General caution,0.9722197,18,True,0.9722197,0.0,0.8039701,True
+test,4312,18,confirm,18,0.9987753,True,General caution,General caution,0.96327174,18,True,0.96327174,0.0,0.8185896,True
+test,4608,18,confirm,18,0.99902344,True,General caution,General caution,0.97800434,18,True,0.97800434,0.0,0.86068046,True
+test,4472,18,confirm,18,0.9907808,True,General caution,General caution,0.8786953,18,True,0.8786953,0.0,0.741615,True
+test,4533,18,confirm,18,0.9981213,True,General caution,General caution,0.9471729,18,True,0.9471729,0.0,0.7720494,True
+test,4337,18,confirm,18,0.99903595,True,General caution,General caution,0.98058754,18,True,0.98058754,0.0,0.8588429,True
+test,4455,18,confirm,18,0.99860483,True,General caution,General caution,0.9636231,18,True,0.9636231,0.0,0.81331336,True
+test,4642,18,confirm,18,0.985008,True,General caution,General caution,0.7878972,18,True,0.7878972,0.0,0.76137143,True
+test,8472,35,confirm,35,0.9982735,True,Ahead only,Ahead only,0.9383778,35,True,0.9383778,0.0,0.84854907,True
+test,8549,35,confirm,19,0.55159956,False,Ahead only,Dangerous curve left,0.13999112,19,False,0.4298156,0.2898245,0.03840086,True
+test,8340,35,confirm,6,0.40641895,False,Ahead only,End of speed limit (80km/h),0.6096262,35,True,0.4753792,-0.13424698,0.13592073,True
+test,8254,35,confirm,35,0.9976533,True,Ahead only,Ahead only,0.9262465,35,True,0.9262465,0.0,0.86577916,True
+test,8473,35,confirm,35,0.968211,True,Ahead only,Ahead only,0.8759205,35,True,0.8759205,0.0,0.59693605,True
+test,8457,35,confirm,35,0.99724233,True,Ahead only,Ahead only,0.9603269,35,True,0.9603269,0.0,0.91694945,True
+test,8469,35,confirm,35,0.9467472,True,Ahead only,Ahead only,0.899002,35,True,0.899002,0.0,0.78429306,True
+test,8227,35,confirm,35,0.99854326,True,Ahead only,Ahead only,0.92880505,35,True,0.92880505,0.0,0.8689648,True
+test,8532,35,confirm,35,0.99714154,True,Ahead only,Ahead only,0.93665135,35,True,0.93665135,0.0,0.87343305,True
+test,8337,35,confirm,35,0.99847573,True,Ahead only,Ahead only,0.93429875,35,True,0.93429875,0.0,0.8735563,True
