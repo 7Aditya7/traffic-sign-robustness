@@ -1,0 +1,7 @@
+{
+  "class_a": 18,
+  "class_b": 35,
+  "explore_similarity": 0.10202872891318548,
+  "rule": "maximum cross-family similarity; ties by class IDs",
+  "run_key": "955dfbb57c82877d"
+}

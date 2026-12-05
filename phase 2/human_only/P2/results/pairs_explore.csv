@@ -1,0 +1,37 @@
+a,b,class_a,class_b,relation,similarity
+1,2,30 km/h,50 km/h,Same family,0.17994619166128947
+1,5,30 km/h,80 km/h,Same family,0.06487114430394236
+1,18,30 km/h,Caution,Different families,-0.0898049575942553
+1,25,30 km/h,Road work,Different families,0.03704036527306022
+1,26,30 km/h,Signals,Different families,0.02385220197261227
+1,33,30 km/h,Right,Different families,-0.02109850472769587
+1,34,30 km/h,Left,Different families,0.07976894183647004
+1,35,30 km/h,Ahead,Different families,-0.025633483574492612
+2,5,50 km/h,80 km/h,Same family,0.0037800967477464413
+2,18,50 km/h,Caution,Different families,-0.014275794369976986
+2,25,50 km/h,Road work,Different families,0.0182244141014662
+2,26,50 km/h,Signals,Different families,-0.026802128441939715
+2,33,50 km/h,Right,Different families,0.03393080390790518
+2,34,50 km/h,Left,Different families,0.09901516063200515
+2,35,50 km/h,Ahead,Different families,-0.057712089435430915
+5,18,80 km/h,Caution,Different families,-0.025621640819564584
+5,25,80 km/h,Road work,Different families,-0.027343462978893274
+5,26,80 km/h,Signals,Different families,-0.023889484723132605
+5,33,80 km/h,Right,Different families,-0.05870735872367508
+5,34,80 km/h,Left,Different families,-0.015734548734312327
+5,35,80 km/h,Ahead,Different families,0.09192253460096642
+18,25,Caution,Road work,Same family,0.04760535120114103
+18,26,Caution,Signals,Same family,0.43417980396646766
+18,33,Caution,Right,Different families,-0.022052241136668524
+18,34,Caution,Left,Different families,-0.05702475786033568
+18,35,Caution,Ahead,Different families,0.10202872891318548
+25,26,Road work,Signals,Same family,0.0125842935102581
+25,33,Road work,Right,Different families,-0.010629052878068089
+25,34,Road work,Left,Different families,0.003278297262014191
+25,35,Road work,Ahead,Different families,-0.03560795268828864
+26,33,Signals,Right,Different families,-0.051064267988201
+26,34,Signals,Left,Different families,-0.05942625047257487
+26,35,Signals,Ahead,Different families,0.0647981560347991
+33,34,Right,Left,Same family,0.3263435429082847
+33,35,Right,Ahead,Same family,-0.0963778901651865
+34,35,Left,Ahead,Same family,-0.12548368978442215
