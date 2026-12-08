@@ -1,6 +1,5 @@
 import argparse
 import json
-import hashlib
 import platform
 from pathlib import Path
 import numpy as np
@@ -162,6 +161,13 @@ def extract(pilot=False):
         for _, g in sample.groupby('group'):
             ids = g.sample(n=max(1, round(len(g) * 0.3)), random_state=SEED + 1).index
             sample.loc[ids, 'subset'] = 'confirm'
+    if not pilot and any((folder / 'masks').glob('*.npz')):
+        previous = pd.read_csv(folder / 'manifest.csv')
+        columns = ['image_id', 'group', 'subset', 'width', 'height']
+        if not sample[columns].reset_index(drop=True).equals(previous[columns].reset_index(drop=True)):
+            raise RuntimeError('Sample changed. Keep existing results and masks.')
+        if ds._fingerprint != 'ff45d06818947202':
+            raise RuntimeError('Dataset fingerprint changed. Keep existing results and masks.')
     sample.to_csv(folder / 'manifest.csv', index=False)
     for k, row in enumerate(sample.itertuples(), 1):
         im = ds[int(row.image_id)]['image'].convert('RGB')
@@ -386,6 +392,8 @@ def enrichment(maps, masks):
 
 def ci(x):
     x = np.asarray(x)
+    if len(x) == 1:
+        return float(x[0]), np.nan, np.nan
     rng = np.random.default_rng(SEED)
     boot = rng.choice(x, (2000, len(x)), replace=True).mean(1)
     lo, hi = np.quantile(boot, [0.025, 0.975])
@@ -441,37 +449,66 @@ def analyze():
         ))
     stat = pd.DataFrame(summaries)
     stat.to_csv(tables / 'summary.csv', index=False)
-    for subset in stat.subset.unique():
-        s = stat[(stat.subset == subset) & (stat.layer == stat.layer.max())]
-        fig, axes = plt.subplots(1, 4, figsize=(14, 4), sharey=True)
-        for ax, reg in zip(axes, REGIONS):
-            t = s[s.region == reg].set_index('group').reindex(GROUPS).dropna(subset=['mean_delta'])
-            x = np.arange(len(t))
-            ax.errorbar(
-                x,
-                t.mean_delta,
-                yerr=[np.maximum(0, t.mean_delta - t.lo), np.maximum(0, t.hi - t.mean_delta)],
-                fmt='o',
-                capsize=3
-            )
-            ax.axhline(0, color='gray', ls='--')
-            ax.set_xticks(x, [f'{g}\nn={int(n)}' for g, n in zip(t.index, t.n)], rotation=35, ha='right')
-            ax.set_title(reg)
-        axes[0].set_ylabel('Blur minus clean enrichment')
-        fig.suptitle(f'Final-layer attention redistribution — {subset} (95% image bootstrap intervals)')
+    groups = GROUPS
+    labels = [g.replace('_', ' ') for g in groups]
+    regions = REGIONS
+    colors = ['tab:orange', 'tab:red', 'tab:blue', 'tab:green']
+    data = d
+    summary = stat
+    last_layer = data.layer.max()
+    rng = np.random.default_rng(2026)
+
+    for subset in ["explore", "confirm"]:
+        fig, axes = plt.subplots(1, 4, figsize=(13, 4.5))
+        for ax, region in zip(axes, regions):
+            counts = []
+            for i, group in enumerate(groups):
+                points = data[(data.subset == subset) & (data.group == group)
+                              & (data.layer == last_layer) & (data.region == region)]
+                stat = summary[(summary.subset == subset) & (summary.group == group)
+                               & (summary.layer == last_layer) & (summary.region == region)]
+                counts.append(len(points))
+                if points.empty:
+                    continue
+                jitter = rng.uniform(-0.15, 0.15, len(points))
+                ax.scatter(i + jitter, points.delta, color=colors[i], alpha=0.65, s=24)
+                row = stat.iloc[0]
+                if row.n > 1:
+                    ax.vlines(i, row.lo, row.hi, color="black", linewidth=1.5)
+                    ax.hlines([row.lo, row.hi], i - 0.07, i + 0.07, color="black")
+                ax.scatter(i, row.mean_delta, marker="D", s=42, color="black", zorder=4)
+            ax.axhline(0, color="gray", linestyle="--", linewidth=1)
+            ax.set_title(region.capitalize())
+            ax.set_xticks(range(len(groups)), [f"{name}\n(n={n})" for name, n in zip(labels, counts)],
+                          rotation=35, ha="right")
+            ax.set_xlim(-0.4, 3.4)
+            ax.set_ylabel("Blur − clean enrichment")
+        fig.suptitle(f"Final-layer attention redistribution — {subset} (95% bootstrap intervals; n > 1)")
         fig.tight_layout()
-        fig.savefig(figures / f'regions_{subset}.png', dpi=180)
+        fig.savefig(figures / f"regions_{subset}.png", dpi=180, bbox_inches="tight")
         plt.close(fig)
+    for subset in ["explore", "confirm"]:
         fig, axes = plt.subplots(1, 2, figsize=(10, 4))
-        for ax, reg in zip(axes, ['symbol', 'background']):
-            for g, t in stat[(stat.subset == subset) & (stat.region == reg)].groupby('group'):
-                ax.plot(t.layer, t.mean_delta, label=g)
-                ax.fill_between(t.layer.to_numpy(), t.lo.to_numpy(), t.hi.to_numpy(), alpha=0.12)
-            ax.axhline(0, color='gray', ls='--')
-            ax.set(title=reg, xlabel='Rollout depth', ylabel='Blur minus clean enrichment')
-            ax.legend(fontsize=7)
+        for ax, region in zip(axes, ["symbol", "background"]):
+            for group, label, color in zip(groups, labels, colors):
+                rows = summary[(summary.subset == subset) & (summary.group == group)
+                               & (summary.region == region)].sort_values("layer")
+                if rows.empty:
+                    continue
+                n = int(rows.n.iloc[0])
+                ax.plot(rows.layer, rows.mean_delta, color=color,
+                        linestyle="--" if n == 1 else "-", label=f"{label} (n={n})")
+                if n > 1:
+                    ax.fill_between(rows.layer.to_numpy(), rows.lo.to_numpy(),
+                                    rows.hi.to_numpy(), color=color, alpha=0.12)
+            ax.axhline(0, color="gray", linestyle=":")
+            ax.set(title=region.capitalize(), xlabel="Rollout depth",
+                   ylabel="Blur − clean enrichment")
+            ax.set_xticks(range(1, int(last_layer) + 1))
+            ax.legend(fontsize=8)
+        fig.suptitle(f"Attention redistribution across layers — {subset}")
         fig.tight_layout()
-        fig.savefig(figures / f'layers_{subset}.png', dpi=180)
+        fig.savefig(figures / f"layers_{subset}.png", dpi=180, bbox_inches="tight")
         plt.close(fig)
     chosen = []
     for g in GROUPS:

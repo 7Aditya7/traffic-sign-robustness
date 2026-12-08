@@ -16,7 +16,6 @@ from plotly.offline import get_plotlyjs
 ROOT = Path(__file__).resolve().parent
 MAIN = ROOT / 'results' / 'main'
 TABLES = MAIN / 'analysis' / 'tables'
-SNAPSHOT = ROOT / 'p3_dashboard_data'
 LOCK = Lock()
 
 
@@ -26,9 +25,7 @@ def records(frame):
 
 def load_data():
     names = ['enrichment.csv', 'summary.csv', 'followup_correlations.csv']
-    source = TABLES if all((TABLES / name).is_file() for name in names) else SNAPSHOT
-    data, summary, corr = [pd.read_csv(source / name) for name in names]
-    summary.loc[summary.n == 1, ['lo', 'hi']] = np.nan
+    data, summary, corr = [pd.read_csv(TABLES / name) for name in names]
     images = data[['image_id', 'group', 'subset', 'min_size']].drop_duplicates()
     if (MAIN / 'manifest.csv').is_file():
         manifest = pd.read_csv(MAIN / 'manifest.csv')
@@ -38,7 +35,7 @@ def load_data():
     images['annotated'] = images.image_id.isin(data.image_id)
     return {'enrichment': records(data), 'summary': records(summary),
             'correlations': records(corr), 'images': records(images),
-            'source': 'Local results' if source == TABLES else 'Uploaded CSV snapshot',
+            'source': 'Local results',
             'max_layer': int(data.layer.max())}
 
 
