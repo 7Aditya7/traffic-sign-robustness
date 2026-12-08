@@ -1,7 +1,0 @@
-1. Review the P3 interaction record and reflection against your own experience. Add exact earlier prompts from your chat history if available. The files are drafts assisted by AI, not independently written personal testimony.
-2. Merge the P3 interaction record and reflection into the team's required Phase II record and updated two-phase reflection. Compare P1/P2 and P4 experiences using their actual contributions. Do not invent their results.
-3. Clarify the Phase I notebook's mention of AI assistance honestly with the team. The assignment allowed light documentation help and code completion for the human-only pair, not code generation.
-4. Merge P3_README.md into your existing P3 README or use it as a new README if none exists. No existing code or result paths need changing.
-5. If using the optional supplement, merge suppl_P3.md into the root-level suppl.md and adjust the image link to the actual committed image location. The included PNG is extracted from the saved notebook output.
-6. Joint P3/P4 comparison and faithfulness results were not supplied. Complete or report the actual status with P4; do not claim these experiments are completed without evidence.
-7. Use the actual team presentation slides and AI reflection, respecting the 10-minute group limit.
