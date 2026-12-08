@@ -1,0 +1,44 @@
+id,dataset_name,model_name
+0,red and white circle 20 kph speed limit,Speed limit (20km/h)
+1,red and white circle 30 kph speed limit,Speed limit (30km/h)
+2,red and white circle 50 kph speed limit,Speed limit (50km/h)
+3,red and white circle 60 kph speed limit,Speed limit (60km/h)
+4,red and white circle 70 kph speed limit,Speed limit (70km/h)
+5,red and white circle 80 kph speed limit,Speed limit (80km/h)
+6,end / de-restriction of 80 kph speed limit,End of speed limit (80km/h)
+7,red and white circle 100 kph speed limit,Speed limit (100km/h)
+8,red and white circle 120 kph speed limit,Speed limit (120km/h)
+9,red and white circle red car and black car no passing,No passing
+10,red and white circle red truck and black car no passing,No passing veh over 3.5 tons
+11,red and white triangle road intersection warning,Right-of-way at intersection
+12,white and yellow diamond priority road,Priority road
+13,red and white upside down triangle yield right-of-way,Yield
+14,stop,Stop
+15,empty red and white circle,No vehicles
+16,red and white circle no truck entry,Veh > 3.5 tons prohibited
+17,red circle with white horizonal stripe no entry,No entry
+18,red and white triangle with exclamation mark warning,General caution
+19,red and white triangle with black left curve approaching warning,Dangerous curve left
+20,red and white triangle with black right curve approaching warning,Dangerous curve right
+21,red and white triangle with black double curve approaching warning,Double curve
+22,red and white triangle rough / bumpy road warning,Bumpy road
+23,red and white triangle car skidding / slipping warning,Slippery road
+24,red and white triangle with merging / narrow lanes warning,Road narrows on the right
+25,red and white triangle with person digging / construction / road work warning,Road work
+26,red and white triangle with traffic light approaching warning,Traffic signals
+27,red and white triangle with person walking warning,Pedestrians
+28,red and white triangle with child and person walking warning,Children crossing
+29,red and white triangle with bicyle warning,Bicycles crossing
+30,red and white triangle with snowflake / ice warning,Beware of ice/snow
+31,red and white triangle with deer warning,Wild animals crossing
+32,white circle with gray strike bar no speed limit,End speed + passing limits
+33,blue circle with white right turn arrow mandatory,Turn right ahead
+34,blue circle with white left turn arrow mandatory,Turn left ahead
+35,blue circle with white forward arrow mandatory,Ahead only
+36,blue circle with white forward or right turn arrow mandatory,Go straight or right
+37,blue circle with white forward or left turn arrow mandatory,Go straight or left
+38,blue circle with white keep right arrow mandatory,Keep right
+39,blue circle with white keep left arrow mandatory,Keep left
+40,blue circle with white arrows indicating a traffic circle,Roundabout mandatory
+41,white circle with gray strike bar indicating no passing for cars has ended,End of no passing
+42,white circle with gray strike bar indicating no passing for trucks has ended,End no passing veh > 3.5 tons

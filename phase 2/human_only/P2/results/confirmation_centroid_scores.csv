@@ -1,0 +1,431 @@
+split,image_id,true_label,subset,prediction,confidence,correct,true_name,prediction_name,own_similarity,nearest_class,nearest_correct,predicted_similarity,predicted_minus_true
+test,59,0,confirm,0,0.9956554,True,Speed limit (20km/h),Speed limit (20km/h),0.9874407,0,True,0.9874407,0.0
+test,58,0,confirm,0,0.99595535,True,Speed limit (20km/h),Speed limit (20km/h),0.99026674,0,True,0.99026674,0.0
+test,22,0,confirm,0,0.9933109,True,Speed limit (20km/h),Speed limit (20km/h),0.96376485,0,True,0.96376485,0.0
+test,25,0,confirm,0,0.9961165,True,Speed limit (20km/h),Speed limit (20km/h),0.9917871,0,True,0.9917871,0.0
+test,24,0,confirm,0,0.99603707,True,Speed limit (20km/h),Speed limit (20km/h),0.9880984,0,True,0.9880984,0.0
+test,50,0,confirm,0,0.9947655,True,Speed limit (20km/h),Speed limit (20km/h),0.9732471,0,True,0.9732471,0.0
+test,32,0,confirm,0,0.99556977,True,Speed limit (20km/h),Speed limit (20km/h),0.9760938,0,True,0.9760938,0.0
+test,21,0,confirm,0,0.9958882,True,Speed limit (20km/h),Speed limit (20km/h),0.99083006,0,True,0.99083006,0.0
+test,3,0,confirm,0,0.9955017,True,Speed limit (20km/h),Speed limit (20km/h),0.9829262,0,True,0.9829262,0.0
+test,33,0,confirm,0,0.9957021,True,Speed limit (20km/h),Speed limit (20km/h),0.9888203,0,True,0.9888203,0.0
+test,385,1,confirm,1,0.99892235,True,Speed limit (30km/h),Speed limit (30km/h),0.96313345,1,True,0.96313345,0.0
+test,544,1,confirm,1,0.99935764,True,Speed limit (30km/h),Speed limit (30km/h),0.97730553,1,True,0.97730553,0.0
+test,345,1,confirm,1,0.9993799,True,Speed limit (30km/h),Speed limit (30km/h),0.9916257,1,True,0.9916257,0.0
+test,287,1,confirm,1,0.9994148,True,Speed limit (30km/h),Speed limit (30km/h),0.9925519,1,True,0.9925519,0.0
+test,562,1,confirm,1,0.9986077,True,Speed limit (30km/h),Speed limit (30km/h),0.95798004,1,True,0.95798004,0.0
+test,389,1,confirm,1,0.9987859,True,Speed limit (30km/h),Speed limit (30km/h),0.97205603,1,True,0.97205603,0.0
+test,129,1,confirm,1,0.99939406,True,Speed limit (30km/h),Speed limit (30km/h),0.99190515,1,True,0.99190515,0.0
+test,371,1,confirm,1,0.9991161,True,Speed limit (30km/h),Speed limit (30km/h),0.9747552,1,True,0.9747552,0.0
+test,193,1,confirm,1,0.99939585,True,Speed limit (30km/h),Speed limit (30km/h),0.9951325,1,True,0.9951325,0.0
+test,655,1,confirm,1,0.99942434,True,Speed limit (30km/h),Speed limit (30km/h),0.9960875,1,True,0.9960875,0.0
+test,5174,2,confirm,2,0.99930096,True,Speed limit (50km/h),Speed limit (50km/h),0.99003965,2,True,0.99003965,0.0
+test,5027,2,confirm,2,0.99924856,True,Speed limit (50km/h),Speed limit (50km/h),0.99300206,2,True,0.99300206,0.0
+test,5445,2,confirm,2,0.99921453,True,Speed limit (50km/h),Speed limit (50km/h),0.99438626,2,True,0.99438626,0.0
+test,5130,2,confirm,2,0.99920624,True,Speed limit (50km/h),Speed limit (50km/h),0.9931174,2,True,0.9931174,0.0
+test,5451,2,confirm,2,0.9992342,True,Speed limit (50km/h),Speed limit (50km/h),0.99561375,2,True,0.99561375,0.0
+test,5348,2,confirm,2,0.9992199,True,Speed limit (50km/h),Speed limit (50km/h),0.9947493,2,True,0.9947493,0.0
+test,5121,2,confirm,2,0.9992829,True,Speed limit (50km/h),Speed limit (50km/h),0.9926524,2,True,0.9926524,0.0
+test,4869,2,confirm,2,0.99910635,True,Speed limit (50km/h),Speed limit (50km/h),0.9538049,2,True,0.9538049,0.0
+test,4792,2,confirm,2,0.99928254,True,Speed limit (50km/h),Speed limit (50km/h),0.9954894,2,True,0.9954894,0.0
+test,4916,2,confirm,2,0.9988549,True,Speed limit (50km/h),Speed limit (50km/h),0.9840108,2,True,0.9840108,0.0
+test,7340,3,confirm,3,0.99659854,True,Speed limit (60km/h),Speed limit (60km/h),0.98821294,3,True,0.98821294,0.0
+test,7385,3,confirm,3,0.99497616,True,Speed limit (60km/h),Speed limit (60km/h),0.99257386,3,True,0.99257386,0.0
+test,7118,3,confirm,3,0.99614763,True,Speed limit (60km/h),Speed limit (60km/h),0.9907298,3,True,0.9907298,0.0
+test,7124,3,confirm,3,0.9953107,True,Speed limit (60km/h),Speed limit (60km/h),0.99445575,3,True,0.99445575,0.0
+test,7110,3,confirm,3,0.9960204,True,Speed limit (60km/h),Speed limit (60km/h),0.99211127,3,True,0.99211127,0.0
+test,6998,3,confirm,3,0.9965119,True,Speed limit (60km/h),Speed limit (60km/h),0.9910577,3,True,0.9910577,0.0
+test,7079,3,confirm,3,0.9958929,True,Speed limit (60km/h),Speed limit (60km/h),0.99156064,3,True,0.99156064,0.0
+test,7109,3,confirm,3,0.9961448,True,Speed limit (60km/h),Speed limit (60km/h),0.99181235,3,True,0.99181235,0.0
+test,7172,3,confirm,3,0.995806,True,Speed limit (60km/h),Speed limit (60km/h),0.99395037,3,True,0.99395037,0.0
+test,7303,3,confirm,3,0.9962071,True,Speed limit (60km/h),Speed limit (60km/h),0.99174863,3,True,0.99174863,0.0
+test,10222,4,confirm,4,0.99944705,True,Speed limit (70km/h),Speed limit (70km/h),0.9931244,4,True,0.9931244,0.0
+test,9624,4,confirm,4,0.99944,True,Speed limit (70km/h),Speed limit (70km/h),0.99173427,4,True,0.99173427,0.0
+test,9684,4,confirm,4,0.9994486,True,Speed limit (70km/h),Speed limit (70km/h),0.9955117,4,True,0.9955117,0.0
+test,9967,4,confirm,4,0.9994172,True,Speed limit (70km/h),Speed limit (70km/h),0.9951118,4,True,0.9951118,0.0
+test,9988,4,confirm,4,0.9993081,True,Speed limit (70km/h),Speed limit (70km/h),0.971786,4,True,0.971786,0.0
+test,9984,4,confirm,4,0.9994481,True,Speed limit (70km/h),Speed limit (70km/h),0.99287677,4,True,0.99287677,0.0
+test,9889,4,confirm,4,0.99945325,True,Speed limit (70km/h),Speed limit (70km/h),0.99596363,4,True,0.99596363,0.0
+test,9783,4,confirm,4,0.9994105,True,Speed limit (70km/h),Speed limit (70km/h),0.985637,4,True,0.985637,0.0
+test,10055,4,confirm,4,0.99948287,True,Speed limit (70km/h),Speed limit (70km/h),0.9919604,4,True,0.9919604,0.0
+test,9596,4,confirm,4,0.99937624,True,Speed limit (70km/h),Speed limit (70km/h),0.98831844,4,True,0.98831844,0.0
+test,10801,5,confirm,5,0.99898916,True,Speed limit (80km/h),Speed limit (80km/h),0.992479,5,True,0.992479,0.0
+test,10644,5,confirm,5,0.99868494,True,Speed limit (80km/h),Speed limit (80km/h),0.98688763,5,True,0.98688763,0.0
+test,10476,5,confirm,5,0.9987311,True,Speed limit (80km/h),Speed limit (80km/h),0.9818123,5,True,0.9818123,0.0
+test,11015,5,confirm,5,0.99884415,True,Speed limit (80km/h),Speed limit (80km/h),0.992345,5,True,0.992345,0.0
+test,10663,5,confirm,5,0.9989967,True,Speed limit (80km/h),Speed limit (80km/h),0.9930285,5,True,0.9930285,0.0
+test,10536,5,confirm,5,0.99887496,True,Speed limit (80km/h),Speed limit (80km/h),0.989149,5,True,0.989149,0.0
+test,10641,5,confirm,5,0.9985019,True,Speed limit (80km/h),Speed limit (80km/h),0.9635793,5,True,0.9635793,0.0
+test,10981,5,confirm,5,0.99898094,True,Speed limit (80km/h),Speed limit (80km/h),0.9936068,5,True,0.9936068,0.0
+test,11084,5,confirm,5,0.9983113,True,Speed limit (80km/h),Speed limit (80km/h),0.96527284,5,True,0.96527284,0.0
+test,10971,5,confirm,5,0.99719197,True,Speed limit (80km/h),Speed limit (80km/h),0.9533679,5,True,0.9533679,0.0
+test,11162,6,confirm,6,0.99514353,True,End of speed limit (80km/h),End of speed limit (80km/h),0.97869444,6,True,0.97869444,0.0
+test,11128,6,confirm,6,0.9913641,True,End of speed limit (80km/h),End of speed limit (80km/h),0.9794523,6,True,0.9794523,0.0
+test,11111,6,confirm,6,0.96967566,True,End of speed limit (80km/h),End of speed limit (80km/h),0.95587915,6,True,0.95587915,0.0
+test,11191,6,confirm,6,0.9949216,True,End of speed limit (80km/h),End of speed limit (80km/h),0.9853649,6,True,0.9853649,0.0
+test,11241,6,confirm,6,0.99471587,True,End of speed limit (80km/h),End of speed limit (80km/h),0.99064386,6,True,0.99064386,0.0
+test,11243,6,confirm,6,0.99316686,True,End of speed limit (80km/h),End of speed limit (80km/h),0.98373675,6,True,0.98373675,0.0
+test,11205,6,confirm,6,0.99452543,True,End of speed limit (80km/h),End of speed limit (80km/h),0.9885924,6,True,0.9885924,0.0
+test,11221,6,confirm,6,0.99475217,True,End of speed limit (80km/h),End of speed limit (80km/h),0.98861897,6,True,0.98861897,0.0
+test,11210,6,confirm,6,0.9948466,True,End of speed limit (80km/h),End of speed limit (80km/h),0.9877045,6,True,0.9877045,0.0
+test,11217,6,confirm,6,0.9949674,True,End of speed limit (80km/h),End of speed limit (80km/h),0.9817194,6,True,0.9817194,0.0
+test,11500,7,confirm,7,0.9988159,True,Speed limit (100km/h),Speed limit (100km/h),0.96531916,7,True,0.96531916,0.0
+test,11307,7,confirm,7,0.9989177,True,Speed limit (100km/h),Speed limit (100km/h),0.99409777,7,True,0.99409777,0.0
+test,11304,7,confirm,7,0.998811,True,Speed limit (100km/h),Speed limit (100km/h),0.9902537,7,True,0.9902537,0.0
+test,11466,7,confirm,7,0.99865437,True,Speed limit (100km/h),Speed limit (100km/h),0.98091674,7,True,0.98091674,0.0
+test,11625,7,confirm,7,0.99806625,True,Speed limit (100km/h),Speed limit (100km/h),0.9501737,7,True,0.9501737,0.0
+test,11662,7,confirm,7,0.9990376,True,Speed limit (100km/h),Speed limit (100km/h),0.9742415,7,True,0.9742415,0.0
+test,11547,7,confirm,7,0.99191976,True,Speed limit (100km/h),Speed limit (100km/h),0.8419673,7,True,0.8419673,0.0
+test,11574,7,confirm,7,0.99865913,True,Speed limit (100km/h),Speed limit (100km/h),0.98698455,7,True,0.98698455,0.0
+test,11309,7,confirm,7,0.99862134,True,Speed limit (100km/h),Speed limit (100km/h),0.9877628,7,True,0.9877628,0.0
+test,11599,7,confirm,7,0.9988487,True,Speed limit (100km/h),Speed limit (100km/h),0.98832,7,True,0.98832,0.0
+test,11931,8,confirm,8,0.99878865,True,Speed limit (120km/h),Speed limit (120km/h),0.97683656,8,True,0.97683656,0.0
+test,11966,8,confirm,40,0.97610295,False,Speed limit (120km/h),Roundabout mandatory,0.2877655,40,False,0.8450631,0.5572976
+test,11707,8,confirm,8,0.9981263,True,Speed limit (120km/h),Speed limit (120km/h),0.9808731,8,True,0.9808731,0.0
+test,11752,8,confirm,8,0.9988127,True,Speed limit (120km/h),Speed limit (120km/h),0.9764952,8,True,0.9764952,0.0
+test,11983,8,confirm,8,0.99873644,True,Speed limit (120km/h),Speed limit (120km/h),0.9701192,8,True,0.9701192,0.0
+test,11800,8,confirm,8,0.9985613,True,Speed limit (120km/h),Speed limit (120km/h),0.97806746,8,True,0.97806746,0.0
+test,11900,8,confirm,8,0.99875736,True,Speed limit (120km/h),Speed limit (120km/h),0.97549695,8,True,0.97549695,0.0
+test,11746,8,confirm,8,0.9985008,True,Speed limit (120km/h),Speed limit (120km/h),0.98115903,8,True,0.98115903,0.0
+test,11866,8,confirm,8,0.9985832,True,Speed limit (120km/h),Speed limit (120km/h),0.9654293,8,True,0.9654293,0.0
+test,11751,8,confirm,8,0.9974353,True,Speed limit (120km/h),Speed limit (120km/h),0.9536306,8,True,0.9536306,0.0
+test,12527,9,confirm,9,0.99222845,True,No passing,No passing,0.97584534,9,True,0.97584534,0.0
+test,12230,9,confirm,9,0.9884128,True,No passing,No passing,0.9344393,9,True,0.9344393,0.0
+test,12557,9,confirm,9,0.9969311,True,No passing,No passing,0.9965024,9,True,0.9965024,0.0
+test,12567,9,confirm,9,0.9966633,True,No passing,No passing,0.9964745,9,True,0.9964745,0.0
+test,12528,9,confirm,9,0.98631334,True,No passing,No passing,0.9465383,9,True,0.9465383,0.0
+test,12202,9,confirm,9,0.99585354,True,No passing,No passing,0.9931157,9,True,0.9931157,0.0
+test,12389,9,confirm,9,0.99696773,True,No passing,No passing,0.9957117,9,True,0.9957117,0.0
+test,12357,9,confirm,9,0.9968278,True,No passing,No passing,0.9962299,9,True,0.9962299,0.0
+test,12174,9,confirm,9,0.99539065,True,No passing,No passing,0.9909067,9,True,0.9909067,0.0
+test,12220,9,confirm,9,0.99702746,True,No passing,No passing,0.99515927,9,True,0.99515927,0.0
+test,1277,10,confirm,10,0.999175,True,No passing veh over 3.5 tons,No passing veh over 3.5 tons,0.97451526,10,True,0.97451526,0.0
+test,944,10,confirm,10,0.99891376,True,No passing veh over 3.5 tons,No passing veh over 3.5 tons,0.9867787,10,True,0.9867787,0.0
+test,1031,10,confirm,10,0.8215738,True,No passing veh over 3.5 tons,No passing veh over 3.5 tons,0.77546215,10,True,0.77546215,0.0
+test,1181,10,confirm,10,0.9993573,True,No passing veh over 3.5 tons,No passing veh over 3.5 tons,0.9749064,10,True,0.9749064,0.0
+test,1290,10,confirm,10,0.999137,True,No passing veh over 3.5 tons,No passing veh over 3.5 tons,0.98466223,10,True,0.98466223,0.0
+test,1126,10,confirm,10,0.9992169,True,No passing veh over 3.5 tons,No passing veh over 3.5 tons,0.98324317,10,True,0.98324317,0.0
+test,1280,10,confirm,10,0.9992229,True,No passing veh over 3.5 tons,No passing veh over 3.5 tons,0.9845227,10,True,0.9845227,0.0
+test,983,10,confirm,10,0.9987062,True,No passing veh over 3.5 tons,No passing veh over 3.5 tons,0.9814526,10,True,0.9814526,0.0
+test,872,10,confirm,10,0.76677406,True,No passing veh over 3.5 tons,No passing veh over 3.5 tons,0.75856924,10,True,0.75856924,0.0
+test,866,10,confirm,10,0.9906639,True,No passing veh over 3.5 tons,No passing veh over 3.5 tons,0.9329422,10,True,0.9329422,0.0
+test,1693,11,confirm,30,0.9418232,False,Right-of-way at intersection,Beware of ice/snow,0.5318799,30,False,0.8743336,0.34245372
+test,1454,11,confirm,11,0.99889636,True,Right-of-way at intersection,Right-of-way at intersection,0.98941994,11,True,0.98941994,0.0
+test,1468,11,confirm,11,0.99881774,True,Right-of-way at intersection,Right-of-way at intersection,0.9923428,11,True,0.9923428,0.0
+test,1816,11,confirm,11,0.9984831,True,Right-of-way at intersection,Right-of-way at intersection,0.98571646,11,True,0.98571646,0.0
+test,1757,11,confirm,11,0.99862003,True,Right-of-way at intersection,Right-of-way at intersection,0.98872834,11,True,0.98872834,0.0
+test,1479,11,confirm,11,0.9989925,True,Right-of-way at intersection,Right-of-way at intersection,0.98855925,11,True,0.98855925,0.0
+test,1698,11,confirm,11,0.9989158,True,Right-of-way at intersection,Right-of-way at intersection,0.99136597,11,True,0.99136597,0.0
+test,1519,11,confirm,11,0.99863213,True,Right-of-way at intersection,Right-of-way at intersection,0.9934427,11,True,0.9934427,0.0
+test,1494,11,confirm,11,0.99870265,True,Right-of-way at intersection,Right-of-way at intersection,0.9930243,11,True,0.9930243,0.0
+test,1475,11,confirm,11,0.9983778,True,Right-of-way at intersection,Right-of-way at intersection,0.9854737,11,True,0.9854737,0.0
+test,2491,12,confirm,12,0.99746525,True,Priority road,Priority road,0.9642794,12,True,0.9642794,0.0
+test,2262,12,confirm,12,0.9989986,True,Priority road,Priority road,0.9673619,12,True,0.9673619,0.0
+test,2206,12,confirm,12,0.9891516,True,Priority road,Priority road,0.9321084,12,True,0.9321084,0.0
+test,1919,12,confirm,12,0.999151,True,Priority road,Priority road,0.9776078,12,True,0.9776078,0.0
+test,2473,12,confirm,12,0.99872833,True,Priority road,Priority road,0.9662887,12,True,0.9662887,0.0
+test,2392,12,confirm,12,0.93024904,True,Priority road,Priority road,0.83939993,12,True,0.83939993,0.0
+test,2192,12,confirm,12,0.9962824,True,Priority road,Priority road,0.9438801,12,True,0.9438801,0.0
+test,2090,12,confirm,12,0.80595404,True,Priority road,Priority road,0.772962,12,True,0.772962,0.0
+test,2003,12,confirm,12,0.9990195,True,Priority road,Priority road,0.89505494,12,True,0.89505494,0.0
+test,2357,12,confirm,12,0.999416,True,Priority road,Priority road,0.9698664,12,True,0.9698664,0.0
+test,2740,13,confirm,13,0.99947256,True,Yield,Yield,0.99204755,13,True,0.99204755,0.0
+test,2888,13,confirm,13,0.9995635,True,Yield,Yield,0.9926432,13,True,0.9926432,0.0
+test,3256,13,confirm,13,0.9995316,True,Yield,Yield,0.99640214,13,True,0.99640214,0.0
+test,2558,13,confirm,13,0.99956936,True,Yield,Yield,0.9964681,13,True,0.9964681,0.0
+test,2859,13,confirm,13,0.99955076,True,Yield,Yield,0.99735725,13,True,0.99735725,0.0
+test,3140,13,confirm,13,0.9994815,True,Yield,Yield,0.9902804,13,True,0.9902804,0.0
+test,2881,13,confirm,13,0.99949527,True,Yield,Yield,0.993587,13,True,0.993587,0.0
+test,3147,13,confirm,13,0.9995454,True,Yield,Yield,0.9967231,13,True,0.9967231,0.0
+test,2846,13,confirm,13,0.99944943,True,Yield,Yield,0.98931813,13,True,0.98931813,0.0
+test,3168,13,confirm,13,0.9995284,True,Yield,Yield,0.9963896,13,True,0.9963896,0.0
+test,3343,14,confirm,14,0.996807,True,Stop,Stop,0.977298,14,True,0.977298,0.0
+test,3333,14,confirm,14,0.998214,True,Stop,Stop,0.95612323,14,True,0.95612323,0.0
+test,3279,14,confirm,14,0.9955006,True,Stop,Stop,0.95625234,14,True,0.95625234,0.0
+test,3479,14,confirm,14,0.9955389,True,Stop,Stop,0.9673596,14,True,0.9673596,0.0
+test,3429,14,confirm,14,0.63377565,True,Stop,Stop,0.85142213,14,True,0.85142213,0.0
+test,3483,14,confirm,14,0.8850926,True,Stop,Stop,0.90084994,14,True,0.90084994,0.0
+test,3283,14,confirm,14,0.99762505,True,Stop,Stop,0.94749296,14,True,0.94749296,0.0
+test,3271,14,confirm,14,0.99612856,True,Stop,Stop,0.972276,14,True,0.972276,0.0
+test,3487,14,confirm,14,0.99743146,True,Stop,Stop,0.964663,14,True,0.964663,0.0
+test,3305,14,confirm,14,0.9978909,True,Stop,Stop,0.9469273,14,True,0.9469273,0.0
+test,3558,15,confirm,15,0.99774146,True,No vehicles,No vehicles,0.9705134,15,True,0.9705134,0.0
+test,3542,15,confirm,40,0.7591683,False,No vehicles,Roundabout mandatory,0.7415575,15,True,0.60886335,-0.13269413
+test,3656,15,confirm,15,0.99783677,True,No vehicles,No vehicles,0.96614146,15,True,0.96614146,0.0
+test,3664,15,confirm,15,0.9927175,True,No vehicles,No vehicles,0.98302317,15,True,0.98302317,0.0
+test,3618,15,confirm,15,0.9929611,True,No vehicles,No vehicles,0.9749413,15,True,0.9749413,0.0
+test,3548,15,confirm,15,0.6136066,True,No vehicles,No vehicles,0.7200781,15,True,0.7200781,0.0
+test,3726,15,confirm,15,0.97160184,True,No vehicles,No vehicles,0.8658049,15,True,0.8658049,0.0
+test,3623,15,confirm,15,0.8748602,True,No vehicles,No vehicles,0.89042115,15,True,0.89042115,0.0
+test,3540,15,confirm,15,0.97912014,True,No vehicles,No vehicles,0.9254805,15,True,0.9254805,0.0
+test,3553,15,confirm,15,0.9963475,True,No vehicles,No vehicles,0.98199666,15,True,0.98199666,0.0
+test,3835,16,confirm,16,0.9977017,True,Veh > 3.5 tons prohibited,Veh > 3.5 tons prohibited,0.9905628,16,True,0.9905628,0.0
+test,3803,16,confirm,16,0.9980465,True,Veh > 3.5 tons prohibited,Veh > 3.5 tons prohibited,0.9923634,16,True,0.9923634,0.0
+test,3771,16,confirm,16,0.99798787,True,Veh > 3.5 tons prohibited,Veh > 3.5 tons prohibited,0.99345237,16,True,0.99345237,0.0
+test,3894,16,confirm,16,0.99804074,True,Veh > 3.5 tons prohibited,Veh > 3.5 tons prohibited,0.9913048,16,True,0.9913048,0.0
+test,3881,16,confirm,16,0.9979716,True,Veh > 3.5 tons prohibited,Veh > 3.5 tons prohibited,0.9941261,16,True,0.9941261,0.0
+test,3805,16,confirm,16,0.9977617,True,Veh > 3.5 tons prohibited,Veh > 3.5 tons prohibited,0.9890777,16,True,0.9890777,0.0
+test,3806,16,confirm,16,0.9931766,True,Veh > 3.5 tons prohibited,Veh > 3.5 tons prohibited,0.9267545,16,True,0.9267545,0.0
+test,3869,16,confirm,16,0.9967822,True,Veh > 3.5 tons prohibited,Veh > 3.5 tons prohibited,0.96830034,16,True,0.96830034,0.0
+test,3761,16,confirm,16,0.99767643,True,Veh > 3.5 tons prohibited,Veh > 3.5 tons prohibited,0.98700166,16,True,0.98700166,0.0
+test,3868,16,confirm,16,0.99811304,True,Veh > 3.5 tons prohibited,Veh > 3.5 tons prohibited,0.99122024,16,True,0.99122024,0.0
+test,4171,17,confirm,17,0.99901557,True,No entry,No entry,0.97579724,17,True,0.97579724,0.0
+test,3925,17,confirm,17,0.9985266,True,No entry,No entry,0.9913797,17,True,0.9913797,0.0
+test,3940,17,confirm,17,0.9970848,True,No entry,No entry,0.9912743,17,True,0.9912743,0.0
+test,4203,17,confirm,17,0.99904746,True,No entry,No entry,0.9745494,17,True,0.9745494,0.0
+test,4007,17,confirm,17,0.9976483,True,No entry,No entry,0.9902698,17,True,0.9902698,0.0
+test,4193,17,confirm,17,0.9985947,True,No entry,No entry,0.98747253,17,True,0.98747253,0.0
+test,3999,17,confirm,17,0.9988248,True,No entry,No entry,0.98195523,17,True,0.98195523,0.0
+test,4195,17,confirm,17,0.9973055,True,No entry,No entry,0.9703242,17,True,0.9703242,0.0
+test,3942,17,confirm,17,0.99866354,True,No entry,No entry,0.9877118,17,True,0.9877118,0.0
+test,3983,17,confirm,17,0.9988249,True,No entry,No entry,0.98114944,17,True,0.98114944,0.0
+test,4336,18,confirm,18,0.9990878,True,General caution,General caution,0.98263603,18,True,0.98263603,0.0
+test,4540,18,confirm,18,0.99917525,True,General caution,General caution,0.983334,18,True,0.983334,0.0
+test,4314,18,confirm,18,0.9987577,True,General caution,General caution,0.9722197,18,True,0.9722197,0.0
+test,4312,18,confirm,18,0.9987753,True,General caution,General caution,0.96327174,18,True,0.96327174,0.0
+test,4608,18,confirm,18,0.99902344,True,General caution,General caution,0.97800434,18,True,0.97800434,0.0
+test,4472,18,confirm,18,0.9907808,True,General caution,General caution,0.8786953,18,True,0.8786953,0.0
+test,4533,18,confirm,18,0.9981213,True,General caution,General caution,0.9471729,18,True,0.9471729,0.0
+test,4337,18,confirm,18,0.99903595,True,General caution,General caution,0.98058754,18,True,0.98058754,0.0
+test,4455,18,confirm,18,0.99860483,True,General caution,General caution,0.9636231,18,True,0.9636231,0.0
+test,4642,18,confirm,18,0.985008,True,General caution,General caution,0.7878972,18,True,0.7878972,0.0
+test,4708,19,confirm,19,0.9822373,True,Dangerous curve left,Dangerous curve left,0.98464674,19,True,0.98464674,0.0
+test,4671,19,confirm,19,0.7021105,True,Dangerous curve left,Dangerous curve left,0.92764187,19,True,0.92764187,0.0
+test,4706,19,confirm,19,0.99554765,True,Dangerous curve left,Dangerous curve left,0.8872309,19,True,0.8872309,0.0
+test,4700,19,confirm,19,0.9957793,True,Dangerous curve left,Dangerous curve left,0.9102454,19,True,0.9102454,0.0
+test,4678,19,confirm,19,0.94280356,True,Dangerous curve left,Dangerous curve left,0.95832485,19,True,0.95832485,0.0
+test,4672,19,confirm,19,0.99596655,True,Dangerous curve left,Dangerous curve left,0.9005177,19,True,0.9005177,0.0
+test,4675,19,confirm,19,0.9957228,True,Dangerous curve left,Dangerous curve left,0.87696177,19,True,0.87696177,0.0
+test,4705,19,confirm,19,0.9835554,True,Dangerous curve left,Dangerous curve left,0.970754,19,True,0.970754,0.0
+test,4692,19,confirm,19,0.97894555,True,Dangerous curve left,Dangerous curve left,0.98957705,19,True,0.98957705,0.0
+test,4695,19,confirm,19,0.99568295,True,Dangerous curve left,Dangerous curve left,0.9069475,19,True,0.9069475,0.0
+test,5460,20,confirm,20,0.99805593,True,Dangerous curve right,Dangerous curve right,0.9927641,20,True,0.9927641,0.0
+test,5536,20,confirm,20,0.9976144,True,Dangerous curve right,Dangerous curve right,0.9819927,20,True,0.9819927,0.0
+test,5514,20,confirm,20,0.99783176,True,Dangerous curve right,Dangerous curve right,0.99099815,20,True,0.99099815,0.0
+test,5547,20,confirm,20,0.99793446,True,Dangerous curve right,Dangerous curve right,0.9894201,20,True,0.9894201,0.0
+test,5503,20,confirm,20,0.99783915,True,Dangerous curve right,Dangerous curve right,0.9924635,20,True,0.9924635,0.0
+test,5517,20,confirm,20,0.9892157,True,Dangerous curve right,Dangerous curve right,0.9239636,20,True,0.9239636,0.0
+test,5543,20,confirm,20,0.99769586,True,Dangerous curve right,Dangerous curve right,0.98627275,20,True,0.98627275,0.0
+test,5472,20,confirm,20,0.9981154,True,Dangerous curve right,Dangerous curve right,0.98684865,20,True,0.98684865,0.0
+test,5542,20,confirm,20,0.9977155,True,Dangerous curve right,Dangerous curve right,0.98461914,20,True,0.98461914,0.0
+test,5523,20,confirm,20,0.99790996,True,Dangerous curve right,Dangerous curve right,0.9763776,20,True,0.9763776,0.0
+test,5552,21,confirm,21,0.99733007,True,Double curve,Double curve,0.9811868,21,True,0.9811868,0.0
+test,5587,21,confirm,21,0.9856456,True,Double curve,Double curve,0.92301494,21,True,0.92301494,0.0
+test,5599,21,confirm,21,0.99732625,True,Double curve,Double curve,0.97945315,21,True,0.97945315,0.0
+test,5553,21,confirm,21,0.99683666,True,Double curve,Double curve,0.9697295,21,True,0.9697295,0.0
+test,5629,21,confirm,21,0.99700695,True,Double curve,Double curve,0.9716534,21,True,0.9716534,0.0
+test,5627,21,confirm,21,0.99691606,True,Double curve,Double curve,0.9783821,21,True,0.9783821,0.0
+test,5570,21,confirm,21,0.9913935,True,Double curve,Double curve,0.9267144,21,True,0.9267144,0.0
+test,5611,21,confirm,21,0.9932029,True,Double curve,Double curve,0.93841445,21,True,0.93841445,0.0
+test,5619,21,confirm,21,0.9970126,True,Double curve,Double curve,0.9647345,21,True,0.9647345,0.0
+test,5581,21,confirm,21,0.99714667,True,Double curve,Double curve,0.97095674,21,True,0.97095674,0.0
+test,5699,22,confirm,22,0.9984388,True,Bumpy road,Bumpy road,0.9351051,22,True,0.9351051,0.0
+test,5721,22,confirm,22,0.9983712,True,Bumpy road,Bumpy road,0.9574479,22,True,0.9574479,0.0
+test,5652,22,confirm,22,0.9984553,True,Bumpy road,Bumpy road,0.94725955,22,True,0.94725955,0.0
+test,5662,22,confirm,22,0.99821424,True,Bumpy road,Bumpy road,0.9543439,22,True,0.9543439,0.0
+test,5650,22,confirm,22,0.9984168,True,Bumpy road,Bumpy road,0.94575346,22,True,0.94575346,0.0
+test,5726,22,confirm,25,0.8947855,False,Bumpy road,Road work,0.436743,25,False,0.63478947,0.19804648
+test,5704,22,confirm,22,0.99817073,True,Bumpy road,Bumpy road,0.92064774,22,True,0.92064774,0.0
+test,5693,22,confirm,22,0.9984982,True,Bumpy road,Bumpy road,0.94992864,22,True,0.94992864,0.0
+test,5663,22,confirm,22,0.9981749,True,Bumpy road,Bumpy road,0.9514648,22,True,0.9514648,0.0
+test,5689,22,confirm,22,0.99813086,True,Bumpy road,Bumpy road,0.94419384,22,True,0.94419384,0.0
+test,5907,23,confirm,23,0.99831104,True,Slippery road,Slippery road,0.9899665,23,True,0.9899665,0.0
+test,5844,23,confirm,23,0.9983785,True,Slippery road,Slippery road,0.988565,23,True,0.988565,0.0
+test,5768,23,confirm,23,0.99838805,True,Slippery road,Slippery road,0.98925436,23,True,0.98925436,0.0
+test,5882,23,confirm,23,0.99840647,True,Slippery road,Slippery road,0.9906143,23,True,0.9906143,0.0
+test,5801,23,confirm,23,0.9955858,True,Slippery road,Slippery road,0.9698755,23,True,0.9698755,0.0
+test,5878,23,confirm,23,0.99844104,True,Slippery road,Slippery road,0.98567164,23,True,0.98567164,0.0
+test,5762,23,confirm,23,0.9980457,True,Slippery road,Slippery road,0.9836827,23,True,0.9836827,0.0
+test,5795,23,confirm,23,0.9983646,True,Slippery road,Slippery road,0.981401,23,True,0.981401,0.0
+test,5810,23,confirm,23,0.9980438,True,Slippery road,Slippery road,0.9876455,23,True,0.9876455,0.0
+test,5799,23,confirm,23,0.9939746,True,Slippery road,Slippery road,0.9647845,23,True,0.9647845,0.0
+test,5990,24,confirm,24,0.99687505,True,Road narrows on the right,Road narrows on the right,0.98488903,24,True,0.98488903,0.0
+test,5929,24,confirm,24,0.99709177,True,Road narrows on the right,Road narrows on the right,0.99326956,24,True,0.99326956,0.0
+test,5975,24,confirm,24,0.9969613,True,Road narrows on the right,Road narrows on the right,0.99396074,24,True,0.99396074,0.0
+test,5976,24,confirm,24,0.9971155,True,Road narrows on the right,Road narrows on the right,0.9888536,24,True,0.9888536,0.0
+test,5937,24,confirm,24,0.9967975,True,Road narrows on the right,Road narrows on the right,0.98917866,24,True,0.98917866,0.0
+test,5955,24,confirm,24,0.99713326,True,Road narrows on the right,Road narrows on the right,0.99078596,24,True,0.99078596,0.0
+test,5964,24,confirm,24,0.93465143,True,Road narrows on the right,Road narrows on the right,0.7633337,24,True,0.7633337,0.0
+test,5944,24,confirm,24,0.9966453,True,Road narrows on the right,Road narrows on the right,0.99024814,24,True,0.99024814,0.0
+test,5997,24,confirm,24,0.9970632,True,Road narrows on the right,Road narrows on the right,0.98668957,24,True,0.98668957,0.0
+test,5922,24,confirm,24,0.9948991,True,Road narrows on the right,Road narrows on the right,0.9541197,24,True,0.9541197,0.0
+test,6154,25,confirm,25,0.9660755,True,Road work,Road work,0.8420795,25,True,0.8420795,0.0
+test,6286,25,confirm,25,0.9993337,True,Road work,Road work,0.9894269,25,True,0.9894269,0.0
+test,6252,25,confirm,25,0.99920887,True,Road work,Road work,0.98481214,25,True,0.98481214,0.0
+test,6069,25,confirm,25,0.999332,True,Road work,Road work,0.9953256,25,True,0.9953256,0.0
+test,6051,25,confirm,25,0.9990957,True,Road work,Road work,0.96239436,25,True,0.96239436,0.0
+test,6013,25,confirm,25,0.9993468,True,Road work,Road work,0.991833,25,True,0.991833,0.0
+test,6473,25,confirm,25,0.99939,True,Road work,Road work,0.99127936,25,True,0.99127936,0.0
+test,6463,25,confirm,25,0.9993388,True,Road work,Road work,0.99552786,25,True,0.99552786,0.0
+test,6124,25,confirm,25,0.9993635,True,Road work,Road work,0.986153,25,True,0.986153,0.0
+test,6132,25,confirm,25,0.99834657,True,Road work,Road work,0.94930667,25,True,0.94930667,0.0
+test,6623,26,confirm,26,0.8141569,True,Traffic signals,Traffic signals,0.9638368,26,True,0.9638368,0.0
+test,6531,26,confirm,26,0.608524,True,Traffic signals,Traffic signals,0.632923,26,True,0.632923,0.0
+test,6494,26,confirm,26,0.9968676,True,Traffic signals,Traffic signals,0.90980077,26,True,0.90980077,0.0
+test,6484,26,confirm,26,0.9984261,True,Traffic signals,Traffic signals,0.85852087,26,True,0.85852087,0.0
+test,6654,26,confirm,26,0.99518675,True,Traffic signals,Traffic signals,0.77986914,26,True,0.77986914,0.0
+test,6614,26,confirm,18,0.99110126,False,Traffic signals,General caution,0.80677086,18,False,0.8781289,0.071358025
+test,6645,26,confirm,18,0.9963882,False,Traffic signals,General caution,0.71408635,18,False,0.92850333,0.21441698
+test,6525,26,confirm,18,0.9966689,False,Traffic signals,General caution,0.7323563,18,False,0.9241636,0.19180727
+test,6619,26,confirm,18,0.99286616,False,Traffic signals,General caution,0.7900358,18,False,0.89076746,0.10073167
+test,6526,26,confirm,26,0.9983941,True,Traffic signals,Traffic signals,0.85830724,26,True,0.85830724,0.0
+test,6682,27,confirm,27,0.9953819,True,Pedestrians,Pedestrians,0.965229,27,True,0.965229,0.0
+test,6709,27,confirm,27,0.9950441,True,Pedestrians,Pedestrians,0.96193373,27,True,0.96193373,0.0
+test,6666,27,confirm,27,0.58345264,True,Pedestrians,Pedestrians,0.82459325,27,True,0.82459325,0.0
+test,6693,27,confirm,27,0.9948212,True,Pedestrians,Pedestrians,0.96507835,27,True,0.96507835,0.0
+test,6699,27,confirm,27,0.99757284,True,Pedestrians,Pedestrians,0.8899113,27,True,0.8899113,0.0
+test,6716,27,confirm,27,0.9908223,True,Pedestrians,Pedestrians,0.9715906,27,True,0.9715906,0.0
+test,6670,27,confirm,27,0.99761236,True,Pedestrians,Pedestrians,0.90485454,27,True,0.90485454,0.0
+test,6675,27,confirm,27,0.9971316,True,Pedestrians,Pedestrians,0.94159704,27,True,0.94159704,0.0
+test,6706,27,confirm,27,0.99677116,True,Pedestrians,Pedestrians,0.9426429,27,True,0.9426429,0.0
+test,6660,27,confirm,27,0.9972801,True,Pedestrians,Pedestrians,0.9273671,27,True,0.9273671,0.0
+test,6858,28,confirm,28,0.9965869,True,Children crossing,Children crossing,0.9630679,28,True,0.9630679,0.0
+test,6856,28,confirm,28,0.9965809,True,Children crossing,Children crossing,0.98813665,28,True,0.98813665,0.0
+test,6739,28,confirm,28,0.9813479,True,Children crossing,Children crossing,0.97120535,28,True,0.97120535,0.0
+test,6822,28,confirm,28,0.9968376,True,Children crossing,Children crossing,0.9717447,28,True,0.9717447,0.0
+test,6796,28,confirm,28,0.9964676,True,Children crossing,Children crossing,0.97019994,28,True,0.97019994,0.0
+test,6793,28,confirm,28,0.9964598,True,Children crossing,Children crossing,0.96811813,28,True,0.96811813,0.0
+test,6821,28,confirm,28,0.9953048,True,Children crossing,Children crossing,0.980803,28,True,0.980803,0.0
+test,6744,28,confirm,28,0.9948553,True,Children crossing,Children crossing,0.9760493,28,True,0.9760493,0.0
+test,6861,28,confirm,28,0.9964483,True,Children crossing,Children crossing,0.9829388,28,True,0.9829388,0.0
+test,6792,28,confirm,28,0.9971795,True,Children crossing,Children crossing,0.9732008,28,True,0.9732008,0.0
+test,6932,29,confirm,29,0.9957136,True,Bicycles crossing,Bicycles crossing,0.98949677,29,True,0.98949677,0.0
+test,6942,29,confirm,29,0.99289834,True,Bicycles crossing,Bicycles crossing,0.9674809,29,True,0.9674809,0.0
+test,6878,29,confirm,29,0.9947364,True,Bicycles crossing,Bicycles crossing,0.9818411,29,True,0.9818411,0.0
+test,6876,29,confirm,29,0.9940201,True,Bicycles crossing,Bicycles crossing,0.97693175,29,True,0.97693175,0.0
+test,6954,29,confirm,29,0.9962884,True,Bicycles crossing,Bicycles crossing,0.9926084,29,True,0.9926084,0.0
+test,6955,29,confirm,29,0.9967861,True,Bicycles crossing,Bicycles crossing,0.9862973,29,True,0.9862973,0.0
+test,6912,29,confirm,29,0.9959258,True,Bicycles crossing,Bicycles crossing,0.99130726,29,True,0.99130726,0.0
+test,6898,29,confirm,29,0.9871085,True,Bicycles crossing,Bicycles crossing,0.9054115,29,True,0.9054115,0.0
+test,6909,29,confirm,29,0.9958301,True,Bicycles crossing,Bicycles crossing,0.98524356,29,True,0.98524356,0.0
+test,6952,29,confirm,29,0.99133205,True,Bicycles crossing,Bicycles crossing,0.9684594,29,True,0.9684594,0.0
+test,7492,30,confirm,30,0.9966781,True,Beware of ice/snow,Beware of ice/snow,0.98140454,30,True,0.98140454,0.0
+test,7479,30,confirm,30,0.9938113,True,Beware of ice/snow,Beware of ice/snow,0.9726828,30,True,0.9726828,0.0
+test,7541,30,confirm,30,0.9970726,True,Beware of ice/snow,Beware of ice/snow,0.97381353,30,True,0.97381353,0.0
+test,7450,30,confirm,30,0.7694007,True,Beware of ice/snow,Beware of ice/snow,0.7430407,30,True,0.7430407,0.0
+test,7488,30,confirm,30,0.9930241,True,Beware of ice/snow,Beware of ice/snow,0.94307625,30,True,0.94307625,0.0
+test,7458,30,confirm,30,0.9946103,True,Beware of ice/snow,Beware of ice/snow,0.97144645,30,True,0.97144645,0.0
+test,7430,30,confirm,30,0.99356633,True,Beware of ice/snow,Beware of ice/snow,0.9704865,30,True,0.9704865,0.0
+test,7413,30,confirm,30,0.9962075,True,Beware of ice/snow,Beware of ice/snow,0.9804217,30,True,0.9804217,0.0
+test,7537,30,confirm,30,0.98985237,True,Beware of ice/snow,Beware of ice/snow,0.94810545,30,True,0.94810545,0.0
+test,7456,30,confirm,30,0.9896062,True,Beware of ice/snow,Beware of ice/snow,0.9382324,30,True,0.9382324,0.0
+test,7796,31,confirm,31,0.9984042,True,Wild animals crossing,Wild animals crossing,0.99636066,31,True,0.99636066,0.0
+test,7718,31,confirm,31,0.998389,True,Wild animals crossing,Wild animals crossing,0.99401474,31,True,0.99401474,0.0
+test,7791,31,confirm,31,0.99835026,True,Wild animals crossing,Wild animals crossing,0.99660295,31,True,0.99660295,0.0
+test,7588,31,confirm,31,0.9978855,True,Wild animals crossing,Wild animals crossing,0.9885523,31,True,0.9885523,0.0
+test,7603,31,confirm,31,0.9978097,True,Wild animals crossing,Wild animals crossing,0.9851316,31,True,0.9851316,0.0
+test,7615,31,confirm,31,0.99795294,True,Wild animals crossing,Wild animals crossing,0.9879095,31,True,0.9879095,0.0
+test,7701,31,confirm,31,0.9982445,True,Wild animals crossing,Wild animals crossing,0.99519295,31,True,0.99519295,0.0
+test,7635,31,confirm,31,0.9981299,True,Wild animals crossing,Wild animals crossing,0.99501497,31,True,0.99501497,0.0
+test,7581,31,confirm,31,0.9982116,True,Wild animals crossing,Wild animals crossing,0.9970606,31,True,0.9970606,0.0
+test,7626,31,confirm,31,0.9984132,True,Wild animals crossing,Wild animals crossing,0.99341375,31,True,0.99341375,0.0
+test,7836,32,confirm,32,0.99609995,True,End speed + passing limits,End speed + passing limits,0.99516517,32,True,0.99516517,0.0
+test,7862,32,confirm,32,0.99592894,True,End speed + passing limits,End speed + passing limits,0.9939604,32,True,0.9939604,0.0
+test,7838,32,confirm,32,0.99605596,True,End speed + passing limits,End speed + passing limits,0.99210525,32,True,0.99210525,0.0
+test,7852,32,confirm,32,0.9962334,True,End speed + passing limits,End speed + passing limits,0.9933653,32,True,0.9933653,0.0
+test,7870,32,confirm,32,0.99578756,True,End speed + passing limits,End speed + passing limits,0.99207735,32,True,0.99207735,0.0
+test,7881,32,confirm,32,0.9962119,True,End speed + passing limits,End speed + passing limits,0.995079,32,True,0.995079,0.0
+test,7874,32,confirm,32,0.99631506,True,End speed + passing limits,End speed + passing limits,0.99366593,32,True,0.99366593,0.0
+test,7871,32,confirm,32,0.9959667,True,End speed + passing limits,End speed + passing limits,0.9932049,32,True,0.9932049,0.0
+test,7841,32,confirm,32,0.9962161,True,End speed + passing limits,End speed + passing limits,0.995429,32,True,0.995429,0.0
+test,7853,32,confirm,32,0.9962812,True,End speed + passing limits,End speed + passing limits,0.9955629,32,True,0.9955629,0.0
+test,8059,33,confirm,33,0.51529413,True,Turn right ahead,Turn right ahead,0.586686,33,True,0.586686,0.0
+test,7960,33,confirm,34,0.83271104,False,Turn right ahead,Turn left ahead,0.5969452,34,False,0.6739074,0.07696217
+test,8082,33,confirm,33,0.99804926,True,Turn right ahead,Turn right ahead,0.95727265,33,True,0.95727265,0.0
+test,8037,33,confirm,34,0.85076135,False,Turn right ahead,Turn left ahead,0.6547121,34,False,0.7675649,0.11285281
+test,7900,33,confirm,33,0.9982241,True,Turn right ahead,Turn right ahead,0.9649801,33,True,0.9649801,0.0
+test,8051,33,confirm,33,0.9982533,True,Turn right ahead,Turn right ahead,0.95618534,33,True,0.95618534,0.0
+test,8087,33,confirm,33,0.99807906,True,Turn right ahead,Turn right ahead,0.94063026,33,True,0.94063026,0.0
+test,7921,33,confirm,33,0.67123413,True,Turn right ahead,Turn right ahead,0.8296281,33,True,0.8296281,0.0
+test,7890,33,confirm,34,0.74256855,False,Turn right ahead,Turn left ahead,0.58057106,33,True,0.5738263,-0.0067447424
+test,7991,33,confirm,33,0.99802715,True,Turn right ahead,Turn right ahead,0.9655747,33,True,0.9655747,0.0
+test,8168,34,confirm,34,0.98500556,True,Turn left ahead,Turn left ahead,0.9829273,34,True,0.9829273,0.0
+test,8196,34,confirm,34,0.9861559,True,Turn left ahead,Turn left ahead,0.9845189,34,True,0.9845189,0.0
+test,8213,34,confirm,34,0.98895323,True,Turn left ahead,Turn left ahead,0.96322596,34,True,0.96322596,0.0
+test,8201,34,confirm,34,0.9891995,True,Turn left ahead,Turn left ahead,0.97384095,34,True,0.97384095,0.0
+test,8212,34,confirm,34,0.9838738,True,Turn left ahead,Turn left ahead,0.96717066,34,True,0.96717066,0.0
+test,8190,34,confirm,34,0.99062425,True,Turn left ahead,Turn left ahead,0.98794484,34,True,0.98794484,0.0
+test,8202,34,confirm,34,0.73389393,True,Turn left ahead,Turn left ahead,0.8470001,34,True,0.8470001,0.0
+test,8180,34,confirm,34,0.99312156,True,Turn left ahead,Turn left ahead,0.9805833,34,True,0.9805833,0.0
+test,8114,34,confirm,34,0.99384016,True,Turn left ahead,Turn left ahead,0.9631982,34,True,0.9631982,0.0
+test,8207,34,confirm,34,0.9458633,True,Turn left ahead,Turn left ahead,0.9530284,34,True,0.9530284,0.0
+test,8472,35,confirm,35,0.9982735,True,Ahead only,Ahead only,0.9383778,35,True,0.9383778,0.0
+test,8549,35,confirm,19,0.55159956,False,Ahead only,Dangerous curve left,0.13999112,19,False,0.4298156,0.2898245
+test,8340,35,confirm,6,0.40641895,False,Ahead only,End of speed limit (80km/h),0.6096262,35,True,0.4753792,-0.13424698
+test,8254,35,confirm,35,0.9976533,True,Ahead only,Ahead only,0.9262465,35,True,0.9262465,0.0
+test,8473,35,confirm,35,0.968211,True,Ahead only,Ahead only,0.8759205,35,True,0.8759205,0.0
+test,8457,35,confirm,35,0.99724233,True,Ahead only,Ahead only,0.9603269,35,True,0.9603269,0.0
+test,8469,35,confirm,35,0.9467472,True,Ahead only,Ahead only,0.899002,35,True,0.899002,0.0
+test,8227,35,confirm,35,0.99854326,True,Ahead only,Ahead only,0.92880505,35,True,0.92880505,0.0
+test,8532,35,confirm,35,0.99714154,True,Ahead only,Ahead only,0.93665135,35,True,0.93665135,0.0
+test,8337,35,confirm,35,0.99847573,True,Ahead only,Ahead only,0.93429875,35,True,0.93429875,0.0
+test,8716,36,confirm,36,0.9926345,True,Go straight or right,Go straight or right,0.9715775,36,True,0.9715775,0.0
+test,8707,36,confirm,36,0.9965237,True,Go straight or right,Go straight or right,0.9760015,36,True,0.9760015,0.0
+test,8640,36,confirm,36,0.9957235,True,Go straight or right,Go straight or right,0.985938,36,True,0.985938,0.0
+test,8719,36,confirm,36,0.99458647,True,Go straight or right,Go straight or right,0.96712744,36,True,0.96712744,0.0
+test,8661,36,confirm,36,0.8752257,True,Go straight or right,Go straight or right,0.8578459,36,True,0.8578459,0.0
+test,8675,36,confirm,36,0.9912992,True,Go straight or right,Go straight or right,0.9812092,36,True,0.9812092,0.0
+test,8704,36,confirm,36,0.4208501,True,Go straight or right,Go straight or right,0.60114944,36,True,0.60114944,0.0
+test,8666,36,confirm,36,0.99685365,True,Go straight or right,Go straight or right,0.98287666,36,True,0.98287666,0.0
+test,8714,36,confirm,36,0.99643123,True,Go straight or right,Go straight or right,0.9781321,36,True,0.9781321,0.0
+test,8659,36,confirm,36,0.87390363,True,Go straight or right,Go straight or right,0.8221006,36,True,0.8221006,0.0
+test,8749,37,confirm,37,0.99091786,True,Go straight or left,Go straight or left,0.9777074,37,True,0.9777074,0.0
+test,8775,37,confirm,37,0.9919161,True,Go straight or left,Go straight or left,0.96537894,37,True,0.96537894,0.0
+test,8753,37,confirm,37,0.9318736,True,Go straight or left,Go straight or left,0.937637,37,True,0.937637,0.0
+test,8764,37,confirm,37,0.9727664,True,Go straight or left,Go straight or left,0.9488416,37,True,0.9488416,0.0
+test,8743,37,confirm,37,0.9910159,True,Go straight or left,Go straight or left,0.98372614,37,True,0.98372614,0.0
+test,8785,37,confirm,37,0.99275345,True,Go straight or left,Go straight or left,0.973107,37,True,0.973107,0.0
+test,8765,37,confirm,37,0.97655916,True,Go straight or left,Go straight or left,0.9630748,37,True,0.9630748,0.0
+test,8738,37,confirm,37,0.992878,True,Go straight or left,Go straight or left,0.9732515,37,True,0.9732515,0.0
+test,8766,37,confirm,37,0.99357927,True,Go straight or left,Go straight or left,0.9713595,37,True,0.9713595,0.0
+test,8740,37,confirm,37,0.9855091,True,Go straight or left,Go straight or left,0.9740074,37,True,0.9740074,0.0
+test,9072,38,confirm,38,0.9991998,True,Keep right,Keep right,0.9863725,38,True,0.9863725,0.0
+test,8790,38,confirm,38,0.9991949,True,Keep right,Keep right,0.988178,38,True,0.988178,0.0
+test,9231,38,confirm,38,0.9983929,True,Keep right,Keep right,0.9506245,38,True,0.9506245,0.0
+test,9009,38,confirm,38,0.9989127,True,Keep right,Keep right,0.9711494,38,True,0.9711494,0.0
+test,8864,38,confirm,38,0.9972416,True,Keep right,Keep right,0.97254264,38,True,0.97254264,0.0
+test,8907,38,confirm,38,0.99924374,True,Keep right,Keep right,0.9869659,38,True,0.9869659,0.0
+test,9126,38,confirm,38,0.9844131,True,Keep right,Keep right,0.8379752,38,True,0.8379752,0.0
+test,9172,38,confirm,38,0.9993808,True,Keep right,Keep right,0.9747826,38,True,0.9747826,0.0
+test,9252,38,confirm,38,0.99917346,True,Keep right,Keep right,0.97797143,38,True,0.97797143,0.0
+test,9128,38,confirm,38,0.99926466,True,Keep right,Keep right,0.95566523,38,True,0.95566523,0.0
+test,9516,39,confirm,39,0.9973122,True,Keep left,Keep left,0.9929066,39,True,0.9929066,0.0
+test,9535,39,confirm,39,0.99708897,True,Keep left,Keep left,0.98124814,39,True,0.98124814,0.0
+test,9488,39,confirm,39,0.9973449,True,Keep left,Keep left,0.9935389,39,True,0.9935389,0.0
+test,9487,39,confirm,39,0.9972958,True,Keep left,Keep left,0.99005204,39,True,0.99005204,0.0
+test,9551,39,confirm,39,0.9972934,True,Keep left,Keep left,0.9884704,39,True,0.9884704,0.0
+test,9494,39,confirm,39,0.9971078,True,Keep left,Keep left,0.9920645,39,True,0.9920645,0.0
+test,9480,39,confirm,39,0.9974285,True,Keep left,Keep left,0.98902404,39,True,0.98902404,0.0
+test,9542,39,confirm,39,0.99726427,True,Keep left,Keep left,0.9900584,39,True,0.9900584,0.0
+test,9500,39,confirm,39,0.9964143,True,Keep left,Keep left,0.97406626,39,True,0.97406626,0.0
+test,9509,39,confirm,39,0.9950498,True,Keep left,Keep left,0.938898,39,True,0.938898,0.0
+test,10305,40,confirm,6,0.7387847,False,Roundabout mandatory,End of speed limit (80km/h),0.10499932,6,False,0.60487485,0.49987555
+test,10312,40,confirm,40,0.9933177,True,Roundabout mandatory,Roundabout mandatory,0.9710965,40,True,0.9710965,0.0
+test,10252,40,confirm,40,0.92784125,True,Roundabout mandatory,Roundabout mandatory,0.9440296,40,True,0.9440296,0.0
+test,10306,40,confirm,40,0.99258536,True,Roundabout mandatory,Roundabout mandatory,0.9745393,40,True,0.9745393,0.0
+test,10295,40,confirm,40,0.99405885,True,Roundabout mandatory,Roundabout mandatory,0.9559777,40,True,0.9559777,0.0
+test,10234,40,confirm,40,0.87951404,True,Roundabout mandatory,Roundabout mandatory,0.8227023,40,True,0.8227023,0.0
+test,10318,40,confirm,40,0.9637081,True,Roundabout mandatory,Roundabout mandatory,0.9566543,40,True,0.9566543,0.0
+test,10240,40,confirm,40,0.9917259,True,Roundabout mandatory,Roundabout mandatory,0.9406656,40,True,0.9406656,0.0
+test,10235,40,confirm,40,0.99237555,True,Roundabout mandatory,Roundabout mandatory,0.96537876,40,True,0.96537876,0.0
+test,10259,40,confirm,8,0.985246,False,Roundabout mandatory,Speed limit (120km/h),-0.012501183,8,False,0.81322765,0.82572883
+test,10350,41,confirm,41,0.9911816,True,End of no passing,End of no passing,0.9722173,41,True,0.9722173,0.0
+test,10364,41,confirm,41,0.9914997,True,End of no passing,End of no passing,0.9786539,41,True,0.9786539,0.0
+test,10362,41,confirm,41,0.99459016,True,End of no passing,End of no passing,0.98605335,41,True,0.98605335,0.0
+test,10361,41,confirm,41,0.98838043,True,End of no passing,End of no passing,0.9692962,41,True,0.9692962,0.0
+test,10370,41,confirm,41,0.9913522,True,End of no passing,End of no passing,0.98436296,41,True,0.98436296,0.0
+test,10342,41,confirm,41,0.9920683,True,End of no passing,End of no passing,0.9833629,41,True,0.9833629,0.0
+test,10345,41,confirm,41,0.99465877,True,End of no passing,End of no passing,0.9728383,41,True,0.9728383,0.0
+test,10358,41,confirm,41,0.9853415,True,End of no passing,End of no passing,0.94300485,41,True,0.94300485,0.0
+test,10374,41,confirm,41,0.99435544,True,End of no passing,End of no passing,0.99114954,41,True,0.99114954,0.0
+test,10355,41,confirm,41,0.99407226,True,End of no passing,End of no passing,0.98360837,41,True,0.98360837,0.0
+test,10405,42,confirm,42,0.99541867,True,End no passing veh > 3.5 tons,End no passing veh > 3.5 tons,0.9833896,42,True,0.9833896,0.0
+test,10426,42,confirm,42,0.9962852,True,End no passing veh > 3.5 tons,End no passing veh > 3.5 tons,0.9900471,42,True,0.9900471,0.0
+test,10444,42,confirm,42,0.99569076,True,End no passing veh > 3.5 tons,End no passing veh > 3.5 tons,0.9840521,42,True,0.9840521,0.0
+test,10421,42,confirm,42,0.99387795,True,End no passing veh > 3.5 tons,End no passing veh > 3.5 tons,0.9736401,42,True,0.9736401,0.0
+test,10443,42,confirm,42,0.8725958,True,End no passing veh > 3.5 tons,End no passing veh > 3.5 tons,0.73701465,42,True,0.73701465,0.0
+test,10389,42,confirm,42,0.995432,True,End no passing veh > 3.5 tons,End no passing veh > 3.5 tons,0.99397784,42,True,0.99397784,0.0
+test,10463,42,confirm,42,0.9960251,True,End no passing veh > 3.5 tons,End no passing veh > 3.5 tons,0.98780537,42,True,0.98780537,0.0
+test,10401,42,confirm,42,0.98839647,True,End no passing veh > 3.5 tons,End no passing veh > 3.5 tons,0.9445648,42,True,0.9445648,0.0
+test,10435,42,confirm,42,0.9942825,True,End no passing veh > 3.5 tons,End no passing veh > 3.5 tons,0.95730877,42,True,0.95730877,0.0
+test,10452,42,confirm,42,0.99513125,True,End no passing veh > 3.5 tons,End no passing veh > 3.5 tons,0.9605242,42,True,0.9605242,0.0
