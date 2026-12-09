@@ -8,14 +8,15 @@ Examples:
     python run_inference.py --limit 300
     python run_inference.py --batch-size 32 --out outputs/predictions.parquet
 """
-
+import torch
 import argparse
+import torch.nn as nn
 import json
 from datetime import datetime
 from pathlib import Path
 
 import pandas as pd
-import torch
+
 from datasets import load_dataset
 from tqdm import tqdm
 from transformers import AutoImageProcessor, AutoModelForImageClassification

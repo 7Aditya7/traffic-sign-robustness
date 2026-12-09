@@ -1,0 +1,103 @@
+split,idx,label,label_name,prediction,prediction_name,confidence,top5_predictions,top5_probabilities,corruption,sink_class
+gaussian_noise,4752,2,red and white circle 50 kph speed limit,3,Speed limit (60km/h),0.5558518767356873,[ 3  5  2 38  9],[0.55585188 0.24286035 0.13547702 0.03393574 0.00508869],gaussian_noise,3
+gaussian_noise,5367,2,red and white circle 50 kph speed limit,3,Speed limit (60km/h),0.9604420065879822,[3 5 2 6 7],"[9.60442007e-01 3.48797925e-02 8.64232075e-04 5.63029258e-04
+ 3.97848227e-04]",gaussian_noise,3
+gaussian_noise,10106,4,red and white circle 70 kph speed limit,3,Speed limit (60km/h),0.6979746222496033,[3 5 6 8 1],[0.69797462 0.28904033 0.00227789 0.00118964 0.00100429],gaussian_noise,3
+gaussian_noise,10198,4,red and white circle 70 kph speed limit,3,Speed limit (60km/h),0.8708376288414001,[3 5 4 6 1],[0.87083763 0.10588777 0.00767267 0.00213989 0.00175043],gaussian_noise,3
+gaussian_noise,10526,5,red and white circle 80 kph speed limit,3,Speed limit (60km/h),0.8580305576324463,[ 3  5  9 10  2],[0.85803056 0.06457891 0.03150574 0.01148914 0.0063407 ],gaussian_noise,3
+gaussian_noise,10609,5,red and white circle 80 kph speed limit,3,Speed limit (60km/h),0.38334938883781433,[ 3  5  6  2 20],[0.38334939 0.17153081 0.13728754 0.07312524 0.05228615],gaussian_noise,3
+gaussian_noise,11141,6,end / de-restriction of 80 kph speed limit,3,Speed limit (60km/h),0.7612937092781067,[ 3  6  5 38  8],[0.76129371 0.18119156 0.02867761 0.00677528 0.00201899],gaussian_noise,3
+gaussian_noise,11558,7,red and white circle 100 kph speed limit,3,Speed limit (60km/h),0.5902866125106812,[ 3  5  2 38  1],[0.59028661 0.35309917 0.01968941 0.01380537 0.0033982 ],gaussian_noise,3
+gaussian_noise,11651,7,red and white circle 100 kph speed limit,3,Speed limit (60km/h),0.9916692972183228,[3 5 6 7 8],"[9.91669297e-01 5.59164956e-03 4.06167732e-04 2.37201981e-04
+ 1.90166291e-04]",gaussian_noise,3
+gaussian_noise,11820,8,red and white circle 120 kph speed limit,3,Speed limit (60km/h),0.9627373814582825,[ 3  5  9  2 38],"[9.62737381e-01 2.61822715e-02 1.99486292e-03 1.48592051e-03
+ 9.28993919e-04]",gaussian_noise,3
+gaussian_noise,12114,8,red and white circle 120 kph speed limit,3,Speed limit (60km/h),0.6774568557739258,[ 3  8  5 38  0],[0.67745686 0.19921885 0.04740796 0.02324896 0.00794491],gaussian_noise,3
+gaussian_noise,12333,9,red and white circle red car and black car no passing,3,Speed limit (60km/h),0.549190878868103,[ 3  5 38  6 21],[0.54919088 0.14932364 0.07247122 0.05830622 0.02340744],gaussian_noise,3
+gaussian_noise,12439,9,red and white circle red car and black car no passing,3,Speed limit (60km/h),0.748031735420227,[ 3  9 10  5  6],[0.74803174 0.2142963  0.00543497 0.00407604 0.00244693],gaussian_noise,3
+gaussian_noise,808,10,red and white circle red truck and black car no passing,3,Speed limit (60km/h),0.8638677000999451,[ 3 10  5 40  6],[0.8638677  0.08480723 0.01940814 0.00821308 0.00368432],gaussian_noise,3
+gaussian_noise,1114,10,red and white circle red truck and black car no passing,3,Speed limit (60km/h),0.984735369682312,[ 3 10  5  6  8],"[9.84735370e-01 3.98419984e-03 3.57134198e-03 1.22863625e-03
+ 6.53580646e-04]",gaussian_noise,3
+gaussian_noise,2405,12,white and yellow diamond priority road,3,Speed limit (60km/h),0.6682195663452148,[ 3 12  5  6 29],[0.66821957 0.14297585 0.10107573 0.01514792 0.00988798],gaussian_noise,3
+gaussian_noise,2495,12,white and yellow diamond priority road,3,Speed limit (60km/h),0.6653134226799011,[ 3 40 38  6  2],[0.66531342 0.05092302 0.0509148  0.03367169 0.02544978],gaussian_noise,3
+gaussian_noise,3073,13,red and white upside down triangle yield right-of-way,3,Speed limit (60km/h),0.8109639883041382,[3 8 4 5 6],[0.81096399 0.16089453 0.00282017 0.00271764 0.00184813],gaussian_noise,3
+gaussian_noise,3258,13,red and white upside down triangle yield right-of-way,3,Speed limit (60km/h),0.4845249652862549,[ 3 13  5  6 14],[0.48452497 0.1193906  0.0880339  0.06787267 0.05363655],gaussian_noise,3
+gaussian_noise,3491,14,stop,3,Speed limit (60km/h),0.7514558434486389,[ 3  5 14  6 39],[0.75145584 0.08759931 0.05566772 0.01697784 0.01043458],gaussian_noise,3
+gaussian_noise,3515,14,stop,3,Speed limit (60km/h),0.6444272994995117,[ 3  5  2 34 14],[0.6444273  0.28956118 0.01458392 0.01327484 0.0044941 ],gaussian_noise,3
+gaussian_noise,3548,15,empty red and white circle,3,Speed limit (60km/h),0.5441299080848694,[ 3 15  5  9 32],[0.54412991 0.18099537 0.17602946 0.02813428 0.01630452],gaussian_noise,3
+gaussian_noise,3565,15,empty red and white circle,3,Speed limit (60km/h),0.36484837532043457,[ 3 15  5  9 32],[0.36484838 0.24823782 0.2250742  0.06508092 0.01798773],gaussian_noise,3
+gaussian_noise,3860,16,red and white circle no truck entry,3,Speed limit (60km/h),0.5693845748901367,[ 3  9 40  6 10],[0.56938457 0.20679277 0.05233692 0.02375092 0.02081897],gaussian_noise,3
+gaussian_noise,3875,16,red and white circle no truck entry,3,Speed limit (60km/h),0.5108407735824585,[ 3 40  9  6  5],[0.51084077 0.42128953 0.01107785 0.00634595 0.00588011],gaussian_noise,3
+gaussian_noise,4405,18,red and white triangle with exclamation mark warning,3,Speed limit (60km/h),0.4355962574481964,[ 3  1 40 38  6],[0.43559626 0.20957769 0.07632657 0.0337627  0.02418632],gaussian_noise,3
+gaussian_noise,4653,19,red and white triangle with black left curve approaching warning,3,Speed limit (60km/h),0.5391336679458618,[ 3 21  9 19 41],[0.53913367 0.06896988 0.06883189 0.04968544 0.04736301],gaussian_noise,3
+gaussian_noise,4676,19,red and white triangle with black left curve approaching warning,3,Speed limit (60km/h),0.7261734008789062,[ 3  5  8  6 38],[0.7261734  0.21586816 0.00957922 0.00674561 0.0050523 ],gaussian_noise,3
+gaussian_noise,5854,23,red and white triangle car skidding / slipping warning,3,Speed limit (60km/h),0.17025884985923767,[ 3  0 27  6 41],[0.17025885 0.14992875 0.13229355 0.07292876 0.05860793],gaussian_noise,3
+gaussian_noise,5876,23,red and white triangle car skidding / slipping warning,3,Speed limit (60km/h),0.7916920185089111,[ 3 38 21  6 39],[0.79169202 0.05052232 0.03381137 0.01728974 0.01013932],gaussian_noise,3
+gaussian_noise,7680,31,red and white triangle with deer warning,3,Speed limit (60km/h),0.71063232421875,[ 3  5 10 38 30],[0.71063232 0.17124262 0.02010162 0.01815661 0.01093992],gaussian_noise,3
+gaussian_noise,8247,35,blue circle with white forward arrow mandatory,3,Speed limit (60km/h),0.9806005358695984,[ 3  5  6 32  4],"[9.80600536e-01 1.12071848e-02 1.85499224e-03 5.77459869e-04
+ 4.45400685e-04]",gaussian_noise,3
+gaussian_noise,8585,35,blue circle with white forward arrow mandatory,3,Speed limit (60km/h),0.9102954864501953,[ 3  6  5 29 24],[0.91029549 0.03407912 0.01354157 0.00596497 0.00547152],gaussian_noise,3
+gaussian_noise,8897,38,blue circle with white keep right arrow mandatory,3,Speed limit (60km/h),0.9189914464950562,[ 3  5 38  6  2],"[9.18991446e-01 6.01379350e-02 1.20285852e-02 9.15153592e-04
+ 8.83563247e-04]",gaussian_noise,3
+gaussian_noise,8917,38,blue circle with white keep right arrow mandatory,3,Speed limit (60km/h),0.9203073382377625,[ 3 38  5  8  9],[0.92030734 0.06084984 0.00661492 0.00223254 0.00116881],gaussian_noise,3
+gaussian_noise,9535,39,blue circle with white keep left arrow mandatory,3,Speed limit (60km/h),0.32099753618240356,[ 3 14 17 39 38],[0.32099754 0.11358898 0.0795274  0.07127344 0.04682119],gaussian_noise,3
+gaussian_noise,9540,39,blue circle with white keep left arrow mandatory,3,Speed limit (60km/h),0.9775416254997253,[3 5 6 9 2],[0.97754163 0.0135435  0.00117039 0.00102368 0.00098984],gaussian_noise,3
+gaussian_noise,10265,40,blue circle with white arrows indicating a traffic circle,3,Speed limit (60km/h),0.41933268308639526,[ 3 14  5  6  2],[0.41933268 0.33152464 0.13201433 0.01833578 0.01421544],gaussian_noise,3
+spatter,228,1,red and white circle 30 kph speed limit,40,Roundabout mandatory,0.9817773699760437,[40 10 38  2  1],[0.98177737 0.00587033 0.00136983 0.00127005 0.00122302],spatter,40
+spatter,264,1,red and white circle 30 kph speed limit,40,Roundabout mandatory,0.5265280604362488,[40 38 14 39 21],[0.52652806 0.10535937 0.0994207  0.07133646 0.04253187],spatter,40
+spatter,459,1,red and white circle 30 kph speed limit,40,Roundabout mandatory,0.454983651638031,[40  5  1  2  7],[0.45498365 0.24079815 0.0854979  0.06680106 0.06507377],spatter,40
+spatter,4738,2,red and white circle 50 kph speed limit,40,Roundabout mandatory,0.8227527737617493,[40  2 39 20 38],[0.82275277 0.12157428 0.01035125 0.00455222 0.00399946],spatter,40
+spatter,4873,2,red and white circle 50 kph speed limit,40,Roundabout mandatory,0.9736658334732056,[40  2 39 21 14],[0.97366583 0.00483815 0.00259187 0.00169526 0.00165768],spatter,40
+spatter,5276,2,red and white circle 50 kph speed limit,40,Roundabout mandatory,0.955811619758606,[40  3  9 39 10],[0.95581162 0.00993544 0.00590425 0.00459829 0.00338038],spatter,40
+spatter,7051,3,red and white circle 60 kph speed limit,40,Roundabout mandatory,0.6611781120300293,[40  6 38 39  3],[0.66117811 0.16373612 0.05784978 0.04168888 0.0134357 ],spatter,40
+spatter,7321,3,red and white circle 60 kph speed limit,40,Roundabout mandatory,0.884552001953125,[40  2 38  6  3],[0.884552   0.03272103 0.03145917 0.01404362 0.00464018],spatter,40
+spatter,7399,3,red and white circle 60 kph speed limit,40,Roundabout mandatory,0.9628711938858032,[40  3  5  7 10],[0.96287119 0.00679944 0.00644227 0.00465291 0.00319696],spatter,40
+spatter,9995,4,red and white circle 70 kph speed limit,40,Roundabout mandatory,0.5487217903137207,[40  1 38  2 39],[0.54872179 0.19787517 0.09868989 0.03469982 0.01299017],spatter,40
+spatter,10005,4,red and white circle 70 kph speed limit,40,Roundabout mandatory,0.9448190331459045,[40 14  6 17 39],[0.94481903 0.02437577 0.00662148 0.00296105 0.00166558],spatter,40
+spatter,10067,4,red and white circle 70 kph speed limit,40,Roundabout mandatory,0.9942217469215393,[40  6 39 38  1],"[9.94221747e-01 8.00368900e-04 7.37417780e-04 4.68159589e-04
+ 2.57369713e-04]",spatter,40
+spatter,10668,5,red and white circle 80 kph speed limit,40,Roundabout mandatory,0.5906145572662354,[40  5  3  6 38],[0.59061456 0.29950017 0.03662479 0.01421996 0.01089979],spatter,40
+spatter,10840,5,red and white circle 80 kph speed limit,40,Roundabout mandatory,0.4416715204715729,[40  5 38  3 39],[0.44167152 0.42906159 0.04581391 0.0238573  0.00640394],spatter,40
+spatter,11031,5,red and white circle 80 kph speed limit,40,Roundabout mandatory,0.9921798706054688,[40  3  6 39 20],"[9.92179871e-01 1.46723213e-03 1.09221565e-03 4.62991768e-04
+ 3.83512379e-04]",spatter,40
+spatter,11475,7,red and white circle 100 kph speed limit,40,Roundabout mandatory,0.7844725847244263,[40  7  6 10 16],[0.78447258 0.1924312  0.00292495 0.00266917 0.00163187],spatter,40
+spatter,11632,7,red and white circle 100 kph speed limit,40,Roundabout mandatory,0.993034839630127,[40  3  6 14  7],"[9.93034840e-01 1.24621519e-03 8.76053819e-04 3.85495834e-04
+ 3.68765934e-04]",spatter,40
+spatter,11658,7,red and white circle 100 kph speed limit,40,Roundabout mandatory,0.991381824016571,[40  7  6  3  9],"[9.91381824e-01 1.54291629e-03 1.09885866e-03 6.71898189e-04
+ 5.33513608e-04]",spatter,40
+spatter,11807,8,red and white circle 120 kph speed limit,40,Roundabout mandatory,0.9844638705253601,[40  3  6 39 38],[0.98446387 0.0035753  0.00265283 0.00181296 0.00107181],spatter,40
+spatter,11942,8,red and white circle 120 kph speed limit,40,Roundabout mandatory,0.9846451878547668,[40  5  3  6 39],[0.98464519 0.00245862 0.00188919 0.00136733 0.0013636 ],spatter,40
+spatter,11955,8,red and white circle 120 kph speed limit,40,Roundabout mandatory,0.4001298248767853,[40 16  7  8 14],[0.40012982 0.24089539 0.11364901 0.05832308 0.05365277],spatter,40
+spatter,12162,9,red and white circle red car and black car no passing,40,Roundabout mandatory,0.6130680441856384,[40  3  9 10  6],[0.61306804 0.25849482 0.04028578 0.01159101 0.00981167],spatter,40
+spatter,12270,9,red and white circle red car and black car no passing,40,Roundabout mandatory,0.9458303451538086,[40  9  3  6 39],[0.94583035 0.01158724 0.00977693 0.00549214 0.00473432],spatter,40
+spatter,12441,9,red and white circle red car and black car no passing,40,Roundabout mandatory,0.9158300161361694,[40  3 39  9 17],[0.91583002 0.02252672 0.012057   0.0091586  0.00609756],spatter,40
+spatter,794,10,red and white circle red truck and black car no passing,40,Roundabout mandatory,0.9785176515579224,[40 10 39 20  3],"[9.78517652e-01 8.91909748e-03 2.36149272e-03 1.03838928e-03
+ 7.59457704e-04]",spatter,40
+spatter,1270,10,red and white circle red truck and black car no passing,40,Roundabout mandatory,0.9923580288887024,[40 39 10  6  3],"[9.92358029e-01 1.61735096e-03 6.75475225e-04 6.39705511e-04
+ 5.59665379e-04]",spatter,40
+spatter,1360,10,red and white circle red truck and black car no passing,40,Roundabout mandatory,0.6769526600837708,[40  3  6  5 10],[0.67695266 0.16893607 0.0484645  0.02010108 0.01720856],spatter,40
+spatter,1979,12,white and yellow diamond priority road,40,Roundabout mandatory,0.8671131730079651,[40 12 38 11 17],[0.86711317 0.10244516 0.00244234 0.00238417 0.0021515 ],spatter,40
+spatter,2213,12,white and yellow diamond priority road,40,Roundabout mandatory,0.9953795671463013,[40 39  6 38  3],"[9.95379567e-01 9.86296218e-04 5.43771836e-04 2.43721181e-04
+ 2.21532158e-04]",spatter,40
+spatter,2528,12,white and yellow diamond priority road,40,Roundabout mandatory,0.9500041604042053,[40  6 39  3 14],[0.95000416 0.00868905 0.00809612 0.0076913  0.00275722],spatter,40
+spatter,2650,13,red and white upside down triangle yield right-of-way,40,Roundabout mandatory,0.9853755235671997,[40 39  6 38 13],"[9.85375524e-01 4.48081037e-03 2.48377328e-03 1.14350906e-03
+ 4.82689007e-04]",spatter,40
+spatter,3303,14,stop,40,Roundabout mandatory,0.9746112823486328,[40 14 34 39 38],"[9.74611282e-01 9.20725986e-03 3.83455888e-03 3.67860915e-03
+ 9.46490385e-04]",spatter,40
+spatter,3348,14,stop,40,Roundabout mandatory,0.9912291765213013,[40  3 14 39  6],"[9.91229177e-01 1.31026737e-03 1.16023817e-03 8.18903791e-04
+ 7.88585807e-04]",spatter,40
+spatter,3517,14,stop,40,Roundabout mandatory,0.985365629196167,[40 14 39 34 33],[0.98536563 0.00354752 0.00165347 0.00131085 0.00117424],spatter,40
+spatter,3648,15,empty red and white circle,40,Roundabout mandatory,0.9694139957427979,[40 38  3 15  9],[0.969414   0.00769856 0.00272843 0.00268644 0.00267645],spatter,40
+spatter,3649,15,empty red and white circle,40,Roundabout mandatory,0.9099686741828918,[40 15  9 39 38],[0.90996867 0.05852556 0.00617066 0.00269458 0.00245884],spatter,40
+spatter,3675,15,empty red and white circle,40,Roundabout mandatory,0.7379054427146912,[40 38  3  5  9],[0.73790544 0.08748297 0.0424865  0.03069946 0.02576152],spatter,40
+spatter,3792,16,red and white circle no truck entry,40,Roundabout mandatory,0.6343272924423218,[40  3 16  9  6],[0.63432729 0.14118651 0.07075938 0.05034757 0.01863344],spatter,40
+spatter,3897,16,red and white circle no truck entry,40,Roundabout mandatory,0.8661595582962036,[40 16  3 39  6],[0.86615956 0.04953575 0.01157664 0.0108842  0.00894947],spatter,40
+spatter,3950,17,red circle with white horizonal stripe no entry,40,Roundabout mandatory,0.6789443492889404,[40 17 37 39 36],[0.67894435 0.2617012  0.01060036 0.00631386 0.00510138],spatter,40
+spatter,4135,17,red circle with white horizonal stripe no entry,40,Roundabout mandatory,0.6676273941993713,[40 17 39 38 36],[0.66762739 0.24351735 0.03660185 0.01031689 0.00603522],spatter,40
+spatter,4155,17,red circle with white horizonal stripe no entry,40,Roundabout mandatory,0.9136447310447693,[40 39 17 38 29],[0.91364473 0.04143896 0.01077233 0.00476669 0.00201776],spatter,40
+spatter,5797,23,red and white triangle car skidding / slipping warning,40,Roundabout mandatory,0.779958188533783,[40 39 38 23  6],[0.77995819 0.13789247 0.00942    0.00762079 0.00641085],spatter,40
+spatter,7455,30,red and white triangle with snowflake / ice warning,40,Roundabout mandatory,0.3266579806804657,[40 37 29 39 21],[0.32665798 0.30641028 0.0599569  0.04946207 0.0276471 ],spatter,40
+spatter,7554,30,red and white triangle with snowflake / ice warning,40,Roundabout mandatory,0.19188585877418518,[40 25 11 30 10],[0.19188586 0.19131976 0.15272836 0.14442345 0.06491745],spatter,40
+spatter,8392,35,blue circle with white forward arrow mandatory,40,Roundabout mandatory,0.3101474344730377,[40  3  6 35 14],[0.31014743 0.30052838 0.18932414 0.05772063 0.02414398],spatter,40
+spatter,8400,35,blue circle with white forward arrow mandatory,40,Roundabout mandatory,0.9103986620903015,[40  6 14 39  3],[0.91039866 0.03548685 0.0120366  0.00759903 0.00387779],spatter,40
+spatter,9187,38,blue circle with white keep right arrow mandatory,40,Roundabout mandatory,0.3412802815437317,[40 29 18 17  6],[0.34128028 0.10124647 0.07151256 0.05783078 0.05091824],spatter,40
