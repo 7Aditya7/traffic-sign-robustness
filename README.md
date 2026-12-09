@@ -7,7 +7,7 @@ AI & Visualization, JKU Linz
 We investigate how a pretrained Vision Transformer recognises traffic signs and why its predictions change when images are corrupted. Our goal is to understand systematic errors and internal model behaviour rather than evaluate accuracy alone.
 
 - **Task:** Traffic sign image classification (43 classes).
-- **Model:** [`kelvinandreas/vit-traffic-sign-GTSRB`](https://huggingface.co/kelvinandreas/vit-traffic-sign-GTSRB), a pretrained Vision Transformer (ViT).
+- **Model:** [`kelvinandreas/vit-traffic-sign-GTSRB`](https://github.com/7Aditya7/traffic-sign-robustness/blob/main/phase%201/human_only/README.md), a pretrained Vision Transformer (ViT).
 - **Dataset:** [`tanganke/gtsrb`](https://huggingface.co/datasets/tanganke/gtsrb), the German Traffic Sign Recognition Benchmark (GTSRB). The test split contains 12,630 images. We also use corrupted splits and a controlled Gaussian blur experiment.
 
 ## Team and responsibilities
@@ -17,7 +17,7 @@ We investigate how a pretrained Vision Transformer recognises traffic signs and 
 | P1 | Rudra Prasad Dhungana | Confusion patterns | Layer-wise representations and local error diagnosis |
 | P2 | Sandesh Ghimire | Confidence and high-confidence errors | Semantic representation similarity |
 | P3 | Aditya Khadka | Gaussian blur and class-specific robustness | Attention rollout and semantic region enrichment |
-| P4 | Aaditya Jha | Corruption dashboard and sink classes | Contrastive Integrated Gradients and patch replacement |
+| P4 | Aaditya Jha | [Corruption dashboard and sink classes](https://github.com/7Aditya7/traffic-sign-robustness/blob/main/phase%201/human_only/README.md) | [Contrastive Integrated Gradients and patch replacement](https://github.com/7Aditya7/traffic-sign-robustness/blob/main/phase%202/ai_aided/P4/README.md) |
 
 Pair A (P1 and P2) was AI-assisted in Phase I and designated human-only in Phase II. Pair B (P3 and P4) was human-only in Phase I and AI-assisted in Phase II. The [final reflection](ai_reflection_final.md) describes the actual AI usage, including P2's reported assistance during Phase II.
 
