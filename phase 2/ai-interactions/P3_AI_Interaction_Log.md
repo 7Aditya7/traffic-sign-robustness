@@ -2,7 +2,7 @@
 
 **Who:** Aditya Khadka (K12542755)  
 **Phase:** II – AI-assisted  
-**Notebook:** `P3_Phase2_organized.ipynb`  
+**Notebook:** `P3_Phase2.ipynb`  
 **Model / data:** `kelvinandreas/vit-traffic-sign-GTSRB` on `tanganke/gtsrb`
 
 The prompts below are summarized from the available discussions unless marked as a direct quote. The final implementation and saved results were checked against the project files.
@@ -82,11 +82,3 @@ The prompts below are summarized from the available discussions unless marked as
 - **Why:** It makes it easier to inspect individual observations behind the aggregate plots. Paired heatmaps use the same colour scale at each depth, and the existing masks and attention arrays can be reused.
 - **Problems caused:** None established in the available interaction record. The dashboard is an exploration tool, not an additional independent experiment.
 
----
-
-## Limitations
-
-- The analysis covers only Class 26 at blur radius 1.
-- Semantic masks depend on manual judgement; nine selected images were excluded.
-- The confirmation subset contains 14 images, including four improved images.
-- Attention rollout and correlations provide descriptive evidence, not a causal explanation of the model's prediction.
