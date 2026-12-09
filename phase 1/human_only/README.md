@@ -49,18 +49,7 @@ All figures live in the [`figures/`](figures/) folder.
 
 ---
 
-## Repository Structure
 
-```
-.
-├── run_inference.py          # Generate predictions on all splits
-├── dashboard.py              # Interactive analysis dashboard
-├── outputs/
-│   ├── predictions.parquet   # Full prediction file (required by dashboard)
-│   └── run_info.json         # Accuracy summary + metadata
-├── figures/                  # Static plots used in this README
-└── README.md
-```
 
 ---
 
