@@ -4,7 +4,7 @@
 **Model:** [`kelvinandreas/vit-traffic-sign-GTSRB`](https://huggingface.co/kelvinandreas/vit-traffic-sign-GTSRB)  
 **Dataset:** [`tanganke/gtsrb`](https://huggingface.co/datasets/tanganke/gtsrb)
 
-In this phase I how a Vision Transformer (ViT) traffic-sign classifier performs on the clean GTSRB test set and under common image corruptions (motion blur, noise, spatter, pixelation, etc.).
+In this phase 1 I investigated how a Vision Transformer (ViT) traffic-sign classifier performs on the clean GTSRB test set and under common image corruptions (motion blur, noise, spatter, pixelation, etc.).
 
 The main deliverables of Phase 1 are:
 
