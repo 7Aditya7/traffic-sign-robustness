@@ -1,0 +1,38 @@
+{
+  "model_name": "kelvinandreas/vit-traffic-sign-GTSRB",
+  "dataset_name": "tanganke/gtsrb",
+  "prediction_file": "outputs\\predictions.parquet",
+  "seed": 42,
+  "device": "cuda",
+  "ig_steps": 64,
+  "ig_max_steps": 128,
+  "ig_method": "gausslegendre",
+  "patch_grid": 14,
+  "deletion_fractions": [
+    0.1,
+    0.2,
+    0.25,
+    0.3,
+    0.5
+  ],
+  "random_masks": 20,
+  "replacement_modes": [
+    "black",
+    "blur"
+  ],
+  "run_tag": "MAIN",
+  "pilot_run": false,
+  "color_distance_diagnostic_run": false,
+  "texture_attribution_diagnostic_run": false,
+  "ig_step_sensitivity_run": true,
+  "model_num_labels": 43,
+  "processor_output_size": [
+    224,
+    224
+  ],
+  "torch_version": "2.11.0+cu128",
+  "transformers_version": "5.20.2",
+  "datasets_version": "5.2.0",
+  "captum_version": "0.9.0",
+  "scipy_version": "1.15.3"
+}

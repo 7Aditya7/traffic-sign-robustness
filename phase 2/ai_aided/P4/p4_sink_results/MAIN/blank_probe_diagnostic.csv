@@ -1,0 +1,9 @@
+probe,prediction,confidence,is_sink,corruption,sink_class
+black,3,0.9406019449234009,True,gaussian_noise,3
+gray,3,0.5065310597419739,True,gaussian_noise,3
+white,18,0.49349483847618103,False,gaussian_noise,3
+random_noise,3,0.9557779431343079,True,gaussian_noise,3
+black,3,0.9406019449234009,False,spatter,40
+gray,3,0.5065310597419739,False,spatter,40
+white,18,0.49349483847618103,False,spatter,40
+random_noise,3,0.9557779431343079,False,spatter,40

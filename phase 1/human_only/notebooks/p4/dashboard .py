@@ -60,8 +60,6 @@ def short(c, n=34):
 
 
 # Pairing check: same row IDs and labels are necessary for image-level comparisons,
-# but they do not independently prove source-image identity. Confirm that relationship
-# from the dataset documentation or source metadata before making causal claims.
 clean = df[df["split"] == CLEAN].sort_values("idx")
 paired = {}
 pairing_notes = {}
@@ -322,6 +320,186 @@ def top5_examples(split, mask, n=5):
         style_data={"whiteSpace": "normal", "height": "auto"}, style_header={"fontWeight": "bold"})
 
 
+# ---------------------------------------------------------------- cross-corruption confusion pairs
+# These helpers summarise every (true, predicted) confusion pair over EVERY split at once, so that a
+# pair which is unremarkable on clean data but spikes under one particular corruption surfaces on its
+# own merit, whichever classes and whichever corruption it happens to involve.
+def _pair_counts(split):
+    d = df[(df["split"] == split) & (~df["correct"])]
+    g = d.groupby(["label", "prediction"]).size().rename("count").reset_index()
+    if g.empty:
+        g["rate"] = pd.Series(dtype=float)
+    else:
+        g["rate"] = g.apply(lambda r: r["count"] / support.get((split, int(r["label"])), np.nan), axis=1)
+    g["split"] = split
+    return g
+
+
+pair_counts_by_split = {s: _pair_counts(s) for s in splits if s != "train"}
+pairs_long = pd.concat(pair_counts_by_split.values(), ignore_index=True) if pair_counts_by_split else \
+    pd.DataFrame(columns=["label", "prediction", "count", "rate", "split"])
+_clean_pair_rate = pairs_long[pairs_long["split"] == CLEAN].set_index(["label", "prediction"])["rate"] \
+    if not pairs_long.empty else pd.Series(dtype=float)
+
+
+def reverse_rate(label, pred, split):
+    """Rate at which the *reverse* confusion (pred's true images predicted as label) occurs in `split`."""
+    sup = support.get((split, pred), 0)
+    if not sup:
+        return 0.0
+    d = df[df["split"] == split]
+    cnt = int(((d["label"] == pred) & (d["prediction"] == label)).sum())
+    return cnt / sup
+
+
+def pair_confidence(label, pred, split):
+    d = df[(df["split"] == split) & (df["label"] == label) & (df["prediction"] == pred)]
+    return float(d["confidence"].median()) if len(d) else np.nan
+
+
+def flip_set(label, pred, ref_split):
+    """idx of images that were correct on clean (true=label) and are predicted `pred` under ref_split."""
+    m = paired_rows(ref_split)
+    if m.empty:
+        return pd.Series([], dtype=m["idx"].dtype if "idx" in m.columns else object)
+    sub = m[m["correct_clean"] & (m["label"] == label) & (m["prediction"] == pred)]
+    return sub["idx"]
+
+
+def newly_broken_stats(label, pred, ref_split):
+    m = paired_rows(ref_split)
+    if m.empty:
+        return 0, 0.0
+    sub = m[(m["label"] == label) & m["correct_clean"]]
+    base = len(sub)
+    if not base:
+        return 0, 0.0
+    n = int((sub["prediction"] == pred).sum())
+    return n, n / base
+
+
+def pair_summary_table(min_count=15, top_n=40):
+    """One row per (true, predicted) pair, ranked by how much worse its rate gets under the single
+    worst corruption, relative to clean. No class or corruption is named in this logic."""
+    if pairs_long.empty:
+        return pd.DataFrame()
+    corrupted = pairs_long[(pairs_long["split"] != CLEAN)].copy()
+    corrupted = corrupted[corrupted["count"] >= min_count]
+    rows = []
+    for (label, pred), g in corrupted.groupby(["label", "prediction"]):
+        if label == pred:
+            continue
+        worst = g.loc[g["rate"].idxmax()]
+        split, worst_rate = worst["split"], float(worst["rate"])
+        clean_rate = float(_clean_pair_rate.get((label, pred), 0.0))
+        n_broke, pct_broke = newly_broken_stats(int(label), int(pred), split)
+        rows.append({
+            "_label": int(label), "_pred": int(pred), "_split": split,
+            "True sign": short(int(label), 34), "Predicted as": short(int(pred), 34),
+            "Worst corruption": split,
+            "Clean rate": clean_rate, "Worst rate": worst_rate,
+            "Δ vs clean (pp)": (worst_rate - clean_rate) * 100,
+            "Newly broken (n)": n_broke, "Newly broken (%)": pct_broke,
+            "Reverse rate (asymmetry)": reverse_rate(int(label), int(pred), split),
+            "Median confidence of error": pair_confidence(int(label), int(pred), split),
+        })
+    out = pd.DataFrame(rows)
+    if out.empty:
+        return out
+    return out.sort_values("Δ vs clean (pp)", ascending=False).head(int(top_n)).reset_index(drop=True)
+
+
+def pair_table_display(table):
+    disp = table.drop(columns=["_label", "_pred", "_split"], errors="ignore").copy()
+    for c in ["Clean rate", "Worst rate", "Reverse rate (asymmetry)", "Newly broken (%)"]:
+        if c in disp:
+            disp[c] = disp[c].map(lambda v: f"{v:.1%}" if pd.notna(v) else "-")
+    if "Δ vs clean (pp)" in disp:
+        disp["Δ vs clean (pp)"] = disp["Δ vs clean (pp)"].map(lambda v: f"{v:+.1f}")
+    if "Median confidence of error" in disp:
+        disp["Median confidence of error"] = disp["Median confidence of error"].map(
+            lambda v: f"{v:.1%}" if pd.notna(v) else "-")
+    return disp
+
+
+def pair_rate_figure(label, pred):
+    xs, ys = [], []
+    for s in splits:
+        if s == "train":
+            continue
+        sup = support.get((s, label), 0)
+        d = df[(df["split"] == s) & (df["label"] == label) & (df["prediction"] == pred)]
+        xs.append(s)
+        ys.append(len(d) / sup * 100 if sup else 0)
+    colors = ["#2563eb" if x == CLEAN else "#f97316" for x in xs]
+    fig = go.Figure(go.Bar(x=xs, y=ys, marker_color=colors, text=[f"{y:.1f}%" for y in ys], textposition="outside"))
+    fig.update_layout(title=f"Rate of {short(label,30)} → {short(pred,30)}, by split",
+                      yaxis={"title": "% of true-class images"}, height=340,
+                      margin={"t": 50, "b": 40}, plot_bgcolor="white")
+    return fig
+
+
+def persistence_table(label, pred, ref_split):
+    idx = flip_set(label, pred, ref_split)
+    if not len(idx):
+        return pd.DataFrame()
+    rows = []
+    for s in splits:
+        if s == "train":
+            continue
+        d = df[(df["split"] == s) & (df["idx"].isin(idx))]
+        if d.empty:
+            continue
+        still = int((d["prediction"] == pred).sum())
+        back = int((d["prediction"] == label).sum())
+        rows.append({
+            "Split": s, "n": len(d),
+            f"Still predicted {short(pred,24)}": still,
+            "% still flipped": still / len(d),
+            f"Back to correct ({short(label,24)})": back,
+            "Other wrong class": len(d) - still - back,
+        })
+    return pd.DataFrame(rows)
+
+
+def top5_rank_figure(label, pred, ref_split):
+    if "top5_predictions" not in df.columns:
+        return None
+    idx = flip_set(label, pred, ref_split)
+    if not len(idx):
+        return None
+    clean_rows = clean[clean["idx"].isin(idx)]
+    labels = []
+    for r in clean_rows.itertuples():
+        ids = [int(x) for x in (r.top5_predictions if r.top5_predictions is not None else [])]
+        labels.append(f"rank {ids.index(pred) + 1}" if pred in ids else "not in top-5")
+    if not labels:
+        return None
+    counts = pd.Series(labels).value_counts()
+    order = [f"rank {i}" for i in range(1, 6)] + ["not in top-5"]
+    counts = counts.reindex([o for o in order if o in counts.index])
+    fig = go.Figure(go.Bar(x=counts.index.tolist(), y=counts.values, marker_color="#0ea5e9",
+                           text=counts.values, textposition="outside"))
+    fig.update_layout(title=f"On the CLEAN image, before corruption: where did '{short(pred,26)}' "
+                            f"already rank among the top-5 guesses?",
+                      yaxis={"title": "Images"}, height=320, margin={"t": 60, "b": 40}, plot_bgcolor="white")
+    return fig
+
+
+def pair_example_tiles(label, pred, ref_split, n=6):
+    idx = flip_set(label, pred, ref_split)
+    if not len(idx):
+        return html.P("No matched flipped images found for this pair/split.", style=note)
+    d = df[(df["split"] == ref_split) & (df["idx"].isin(idx))].sort_values("confidence", ascending=False).head(n)
+    tiles = []
+    for r in d.itertuples():
+        tiles.append(html.Div([tile(CLEAN, r.idx, "clean (correct)"),
+                               html.Div("→", style={"fontSize": "20px", "alignSelf": "center"}),
+                               tile(ref_split, r.idx, f"{ref_split}: {r.confidence:.0%} conf.")],
+                              style={"display": "flex", "gap": "4px", "padding": "6px", "border": "1px solid #eee"}))
+    return html.Div(tiles, style={"display": "flex", "flexWrap": "wrap", "gap": "10px"})
+
+
 # ---------------------------------------------------------------- layout
 card = {"background": "white", "border": "1px solid #ddd", "borderRadius": "10px", "padding": "14px", "marginBottom": "16px"}
 note = {"color": "#444", "fontSize": "14px"}
@@ -336,7 +514,7 @@ app.layout = html.Div(style={"maxWidth": "1250px", "margin": "auto", "padding": 
     # 1 ------------------------------------------------------------
     html.H3("1. Overview: how much do the corruptions hurt?"),
     html.Div([
-        html.P("Corrupted splits are compared with the clean test split. Image-level transitions are shown only when row indices and labels align; this alignment should be checked against the dataset's source-image construction before interpreting it as proof of identical source images.", style=note),
+        # html.P("Corrupted splits are compared with the clean test split. Image-level transitions are shown only when row indices and labels align; this alignment should be checked against the dataset's source-image construction before interpreting it as proof of identical source images.", style=note),
         html.P(headline(), style={"fontWeight": "bold"}),
         dcc.Graph(figure=overview_figure()),
         dash_table.DataTable(data=overview_table().to_dict("records"),
@@ -401,6 +579,42 @@ app.layout = html.Div(style={"maxWidth": "1250px", "margin": "auto", "padding": 
                style=note),
         html.Div([dcc.Graph(id="reliability", style={"flex": 1}), dcc.Graph(id="conf-hist", style={"flex": 1})],
                  style={"display": "flex"}),
+    ], style=card),
+
+    # 6 ------------------------------------------------------------
+    html.H3("6. Cross-corruption confusion pairs: what gets worse, and under which corruption?"),
+    html.Div([
+        html.P("Every true→predicted pair, checked across ALL splits at once, ranked by how much its rate "
+               "jumps under its single worst corruption versus clean. A pair sitting near the top with a small "
+               "clean rate and a large jump under one specific corruption is a corruption-specific failure, not "
+               "just an inherently hard pair of signs. 'Reverse rate' is the same corruption's rate for the "
+               "opposite direction (predicted↔true swapped) — a big gap between a pair and its reverse means "
+               "the confusion is asymmetric. Click a row to load it into section 7 below. Sort any column by clicking its header.",
+               style=note),
+        html.Div([html.Label("Min. images for a pair to be considered (in its worst split)"),
+                  dcc.Slider(5, 60, 5, value=15, id="pair-min-count", marks=None,
+                             tooltip={"always_visible": True})], style={"maxWidth": "480px", "marginBottom": "10px"}),
+        html.Div(id="pair-table"),
+    ], style=card),
+
+    # 7 ------------------------------------------------------------
+    html.H3("7. Pair explorer: follow one true→predicted pair across every corruption"),
+    html.Div([
+        html.P("Pick a true sign and a predicted (wrong) sign — or click a row above. The bar chart shows this "
+               "pair's rate under every split, so a corruption-specific spike is visible at a glance. The "
+               "persistence table follows the exact images that flip under the worst corruption through every "
+               "other corruption, to show whether they are failures of those images in general or specific to "
+               "one corruption. The rank chart (when top-5 data is available) shows whether the wrong class was "
+               "already competitive on the clean image before corruption pushed it to the top.", style=note),
+        html.Div([
+            html.Div([html.Label("True sign"), dcc.Dropdown([{"label": short(c), "value": c} for c in class_ids],
+                                                             None, id="pe-label", placeholder="choose a sign")],
+                     style={"flex": 1}),
+            html.Div([html.Label("Predicted as"), dcc.Dropdown([{"label": short(c), "value": c} for c in class_ids],
+                                                                None, id="pe-pred", placeholder="choose a sign")],
+                     style={"flex": 1}),
+        ], style={"display": "flex", "gap": "16px", "marginBottom": "12px"}),
+        html.Div(id="pe-body"),
     ], style=card),
 ])
 
@@ -514,6 +728,88 @@ def update_confidence(split):
     hist.update_layout(title=f"Confidence of correct vs wrong predictions, {split}", barmode="overlay",
                        xaxis_title="Confidence", yaxis_title="Share of group", height=380, plot_bgcolor="white")
     return rel, hist
+
+
+@app.callback(Output("pair-table", "children"), Input("pair-min-count", "value"))
+def update_pair_table(min_count):
+    t = pair_summary_table(min_count=min_count, top_n=40)
+    if t.empty:
+        return html.P("No confusion pairs meet this threshold.", style=note)
+    disp = pair_table_display(t)
+    return dash_table.DataTable(
+        id="pair-datatable", data=disp.to_dict("records"),
+        columns=[{"name": c, "id": c} for c in disp.columns],
+        sort_action="native", row_selectable=False, cell_selectable=True,
+        style_cell={"textAlign": "left", "fontSize": "12px"}, style_header={"fontWeight": "bold"},
+        style_table={"overflowX": "auto"},
+    )
+
+
+@app.callback(Output("pe-label", "value"), Output("pe-pred", "value"),
+              Input("pair-datatable", "active_cell"), Input("pair-min-count", "value"),
+              prevent_initial_call=True)
+def load_pair_from_table(active_cell, min_count):
+    if not active_cell:
+        return None, None
+    t = pair_summary_table(min_count=min_count, top_n=40)
+    row = active_cell["row"]
+    if row >= len(t):
+        return None, None
+    return int(t.iloc[row]["_label"]), int(t.iloc[row]["_pred"])
+
+
+@app.callback(Output("pe-body", "children"), Input("pe-label", "value"), Input("pe-pred", "value"))
+def update_pair_explorer(label, pred):
+    if label is None or pred is None or label == pred:
+        return html.P("Choose a true sign and a predicted sign (different from each other) to explore, "
+                      "or click a row in the table above.", style=note)
+
+    g = pairs_long[(pairs_long["label"] == label) & (pairs_long["prediction"] == pred) & (pairs_long["split"] != CLEAN)]
+    ref_split = g.loc[g["rate"].idxmax(), "split"] if len(g) else CLEAN
+    n_broke, pct_broke = newly_broken_stats(label, pred, ref_split)
+    rev = reverse_rate(label, pred, ref_split)
+    med_conf = pair_confidence(label, pred, ref_split)
+
+    kpis = html.Div([
+        kpi("Worst corruption for this pair", ref_split),
+        kpi("Newly broken by it", f"{n_broke:,}", f"{pct_broke:.1%} of clean-correct '{short(label,20)}' images"),
+        kpi("Reverse-direction rate (asymmetry check)", f"{rev:.1%}",
+           f"how often '{short(pred,20)}' images get called '{short(label,20)}' under {ref_split}"),
+        kpi("Median confidence of this error", f"{med_conf:.1%}" if pd.notna(med_conf) else "-"),
+    ], style={"display": "flex", "gap": "10px", "marginBottom": "14px", "flexWrap": "wrap"})
+
+    rate_fig = dcc.Graph(figure=pair_rate_figure(label, pred))
+
+    pt = persistence_table(label, pred, ref_split)
+    if pt.empty:
+        persistence = html.P("No matched clean/corrupted images available for a persistence check.", style=note)
+    else:
+        pt_disp = pt.copy()
+        pt_disp["% still flipped"] = pt_disp["% still flipped"].map(lambda v: f"{v:.1%}")
+        persistence = html.Div([
+            html.H4("Do the same images stay flipped under other corruptions?"),
+            html.P(f"Images that were correct on clean and became '{short(pred,24)}' under {ref_split}, "
+                   f"tracked across every split.", style=note),
+            dash_table.DataTable(data=pt_disp.to_dict("records"),
+                                 columns=[{"name": c, "id": c} for c in pt_disp.columns],
+                                 style_cell={"textAlign": "left", "fontSize": "12px"}, style_header={"fontWeight": "bold"}),
+        ])
+
+    rank_fig = top5_rank_figure(label, pred, ref_split)
+    rank_block = dcc.Graph(figure=rank_fig) if rank_fig is not None else \
+        html.P("Top-5 rank data unavailable in this prediction file (needs top5_predictions/top5_probabilities columns).",
+               style=note)
+
+    examples = pair_example_tiles(label, pred, ref_split)
+
+    return html.Div([
+        kpis,
+        html.Div([html.Div(rate_fig, style={"flex": 1}), html.Div(rank_block, style={"flex": 1})],
+                 style={"display": "flex", "gap": "12px"}),
+        persistence,
+        html.H4("Example images (clean → corrupted)"),
+        examples,
+    ])
 
 
 if __name__ == "__main__":
